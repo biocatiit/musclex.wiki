@@ -12,7 +12,7 @@ $ sudo apt-get python-pip libjpeg-dev libopencv-dev python-opencv python-qt4 cyt
 # Installing Muscle X program suite #
 Run this command to install Muscle X programs
 ```
-$ sudo pip install -U musclex
+$ sudo pip install musclex
 ```
 # Running a Muscle X program
 Simply run

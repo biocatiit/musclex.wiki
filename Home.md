@@ -1,4 +1,7 @@
 # Welcome to Muscle X Application Suite! 
+[[musclex_logo.png|musclex_logo]]
+
+[[biocat_logo.png|BioCAT]] AND [[IIT_Logo.png|IIT]]
 ## What's Muscle X ?
 The Muscle X program suite is a collection of programs intended to assist with analyzing diffraction X-ray images. 
 

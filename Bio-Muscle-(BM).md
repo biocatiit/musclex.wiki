@@ -1,3 +1,5 @@
+The purpose of the Bio-Muscle program is to analyze the equatorial portion of muscle X-ray diffraction patterns. 
+
 The Bio-Muscle program is designed to:
 * Determine the inter filament lattice spacing, d<sub>10</sub>.
 * Fit Voigt or Gaussian model functions to the diffraction peaks in order to estimate their integrated intensities.

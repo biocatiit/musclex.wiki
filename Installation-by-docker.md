@@ -14,6 +14,6 @@ $ sudo usermod -aG docker [username] # replace [username] with your user name
 # Installing Muscle X program suite #
 Run this command to install Muscle X programs on Docker
 ```
-$ sudo docker pull biocat/musclex
+$ docker pull biocat/musclex
 ```
-Download biocat.sh script from [Here]
+Download musclex.sh script from [Here](https://github.com/biocatiit/musclex/blob/master/musclex.sh)

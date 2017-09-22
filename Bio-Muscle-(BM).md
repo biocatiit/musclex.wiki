@@ -1,3 +1,3 @@
 * [Introduction](https://github.com/biocatiit/musclex/wiki/Bio-Muscle-Introduction)
-* How the program works
-* How to use
+* [How it works](https://github.com/biocatiit/musclex/wiki/Bio-Muscle-How-it-works)
+* [How to use](https://github.com/biocatiit/musclex/wiki/Bio-Muscle-How-to-use)

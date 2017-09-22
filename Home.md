@@ -2,12 +2,12 @@
 The IIT-Biocat program suite is a collection of programs intended to assist with analyzing diffraction X-ray images. 
 
 # The collection includes:
-* [Bio-muscle (bm)](https://bitbucket.org/biocatiit/biocat/wiki/BM/Home)
+* [Bio-muscle (bm)](https://github.com/biocatiit/musclex/wiki/BM_Home)
 * Quadrant Folding (qf)
 * Circular Projection (cp)
 * Diffraction Centroids (dc)
 * DDF Processor (ddf)
 
 # Installing
-* [Requirements](https://bitbucket.org/biocatiit/biocat/wiki/requirement)
-* [Installation steps](https://bitbucket.org/biocatiit/biocat/wiki/BM/installation)
+* [Pip](https://github.com/biocatiit/musclex/wiki/installation_pip)
+* [Docker](https://github.com/biocatiit/musclex/wiki/installation_docker)

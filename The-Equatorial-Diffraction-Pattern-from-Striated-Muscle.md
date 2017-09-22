@@ -1,5 +1,3 @@
-The purpose of the Bio-Muscle program is to analyze the equatorial portion of muscle X-ray diffraction patterns. Here we introduce the origin of the equatorial X-ray pattern and how it may be interpreted. Then we introduce the terminology necessary to understand the functionality of the Bio-Muscle program followed by a detailed explanation of how to use it.
-
 A good introduction to X-ray diffraction of vertebrate muscle can be found in Chapter 2 of Squire, JM, The Structural Basis of Muscular Contraction, Plenum 1981. A treatment of X-ray diffraction from insect flight muscle can be found in Irving (2006) X-ray Diffraction of Indirect Flight Muscle from Drosophila (in Nature's Versatile Engine: Insect Flight Muscle Inside and Out, J Vigoreaux editor Landes Biosciences, Georgetown, TX). 
 
 [[/images/BM/intro_1.png|Figure 1]]

@@ -10,4 +10,4 @@ You will have to click at least 5 points on the ring position, and click Done wh
 
 Also, you can manually set the calibration parameters which are λ, Sdd , and pixel size or fix the center location by input coordinates x,y. 
 
-These parameters are used to calculate d<sub>10</sub> by [[d10.png|d10]]
+These parameters are used to calculate d<sub>10</sub> by [[/images/d10.png|d10]]

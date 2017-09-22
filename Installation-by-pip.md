@@ -14,3 +14,8 @@ Run this command to install Muscle X programs
 ```
 $ sudo pip install -U musclex
 ```
+# Running a Muscle X program
+Simply run
+```
+$ musclex [program shortcut]
+```

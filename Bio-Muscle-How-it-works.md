@@ -13,4 +13,4 @@ The program will process an image by going through multiple processes in the ord
 8. Managing Diffraction Peaks
 9. Fit Model
 
-If there are some parameters that  need to be configured manually to obtain good fits, the program will run these processes again, but it will not start from the beginning. Instead, it will start from the process after the manual one. For example, if the integrated area is set manually, the program will run processes from Produce Histogram to Fit Model because the center, rotation angle and r-min do not need to be recalculated.
+If there are some parameters that  need to be configured manually to obtain good fits, the program will run these processes again, but it will not start from the beginning. Instead, it will start from the process after the manual one. For example, if the Box Width is set manually, the program will run processes from Get Intensity Histogram to Fit Model because the center, rotation angle and r-min do not need to be recalculated.

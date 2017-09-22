@@ -1,8 +1,9 @@
 Once the program run, you will see an input file dialog, so you can select the file you want to process. When the processing window opened, there are 3 tabs on the top, Image, Fitting, and Results.
 
 # Image Tab
-In this tab, you will see the selected image, Display Options section, and Image Processing section, Reject check box, next button previous button, and Process This Folder button.<br/>
-[[/images/BM/imagetab.png|imagetab]]<br/>
+In this tab, you will see the selected image, Display Options section, and Image Processing section, Reject check box, next button previous button, and Process This Folder button.
+
+[[/images/BM/imagetab.png|imagetab]]
 
 ## Display Options
 In Display Options section, you are able to select what you want to see in the image. All check boxes are all about displaying information in the image. In image above, 

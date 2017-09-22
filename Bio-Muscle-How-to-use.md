@@ -21,7 +21,7 @@ In Image Processing section, you will see multiple buttons allow you to calibrat
 After “Calibration Settings” is pressed, there’s a window popped up. This window will allow you to select the calibration image by clicking on Browse or setting parameters manually. See [Calibration Settings](https://github.com/biocatiit/musclex/wiki/Calibration-Settings) for more details
 
 ### Set Rotation and Center
-Before setting manual rotation and center, it’s better to zoom the image to the area of the diffraction because it will be easier to set these parameters correctly. To set the rotation and center, you need to click 2 positions of the image. The first one will be a diffraction peak on one side, and the second one will be the corresponding (opposite) diffraction peak on the other side as shown on the right. To cancel, press ESC.
+Before setting manual rotation and center, it’s better to zoom the image to the area of the diffraction because it will be easier to set these parameters correctly. To set the rotation and center, you need to click 2 positions of the image. The first one will be a reflection peak on one side, and the second one will be the corresponding (opposite) reflection peak on the other side as below. To cancel, press ESC.
 
 	
 ### Set Rotation Angle

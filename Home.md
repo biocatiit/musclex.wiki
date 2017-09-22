@@ -1,5 +1,5 @@
-# Welcome to BioCAT Application Suite! 
-The IIT-Biocat program suite is a collection of programs intended to assist with analyzing diffraction X-ray images. 
+# Welcome to Muscle X Application Suite! 
+The Muscle X program suite is a collection of programs intended to assist with analyzing diffraction X-ray images. 
 
 # The collection includes:
 * [Bio-muscle (bm)](https://bitbucket.org/biocatiit/biocat/wiki/BM/Home)

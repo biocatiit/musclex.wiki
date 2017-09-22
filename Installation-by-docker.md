@@ -1,3 +1,5 @@
+![](https://www.docker.com/sites/default/files/mono_horizontal_large.png)
+
 In order to install the program, you need to install Docker first 
 
 # Installing Docker #

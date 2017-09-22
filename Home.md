@@ -9,5 +9,5 @@ The Muscle X program suite is a collection of programs intended to assist with a
 * DDF Processor (ddf)
 
 # Installing
-* [Pip](https://github.com/biocatiit/musclex/wiki/installation_pip)
-* [Docker](https://github.com/biocatiit/musclex/wiki/installation_docker)
+* [Pip](https://github.com/biocatiit/musclex/wiki/Installation-by-pip)
+* [Docker](https://github.com/biocatiit/musclex/wiki/Installation-by-docker)

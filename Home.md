@@ -1,5 +1,6 @@
-# Welcome to
+# Welcome to Muscle X
 [[musclex_logo.png|musclex_logo]]
+
 ## What's Muscle X ?
 The Muscle X Application Suite is a collection of programs intended to assist with analyzing diffraction X-ray images. 
 

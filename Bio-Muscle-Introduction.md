@@ -2,11 +2,11 @@ The purpose of the Bio-Muscle program is to analyze the equatorial portion of mu
 
 A good introduction to X-ray diffraction of vertebrate muscle can be found in Chapter 2 of Squire, JM, The Structural Basis of Muscular Contraction, Plenum 1981. A treatment of X-ray diffraction from insect flight muscle can be found in Irving (2006) X-ray Diffraction of Indirect Flight Muscle from Drosophila (in Nature's Versatile Engine: Insect Flight Muscle Inside and Out, J Vigoreaux editor Landes Biosciences, Georgetown, TX). 
 
-[[BM_Intro_1.png|frame]]
+[[/BM_intro_1.png|Figure 1]]
 
 The equatorial pattern arises from the projected density of mass in the A-band of the sarcomere. The thick filaments are packed into a hexagonal lattice with thin filaments interdigitated between them either in the trigonal positions (vertebrate muscle - Figure 1A) or half way between adjacent thin filaments (many insect flight muscles - Figure 1B). The density of the filaments projected onto a plane therefore represents a two dimensional crystal with the hexagonal lattice points occupied by thick filaments. One can draw imaginary planes through the crystallographic unit cell (see Figure 1A for vertebrate muscle) corresponding to various values of the so-called Miller indices h & k. In figure 1A are drawn the lattice planes corresponding to the h=1, k=0 (separated by d10) and h=1, k=1 separated by d11). These lattice planes give rise to the two strongest pairs of X-ray reflections in the X-ray diffraction pattern, the 1,0 and 1,1 reflections respectively with intensities I1,0 and I1,1. In insect muscle, the two strongest pairs of reflections are the 1,0 and 2,0 reflections because of its different lattice geometry (Figure 1B).
 
-![Screen Shot 2017-09-20 at 3.33.14 PM.png](https://bitbucket.org/repo/z89bbxo/images/57656266-Screen%20Shot%202017-09-20%20at%203.33.14%20PM.png)
+[[/BM_intro_2.png|Figure 2]]
 
 Figure 2 shows the geometry of a muscle diffraction experiment. The muscle sample is separated from the detector by a distance L. The spacing between thick filaments is ~ 40 nm, large compared to the wavelength of X-rays (~0.1nm). Bragg’s Law, n λ = 2dsin θ, describes the relationship between the lattice spacing d and the scattering angle 2θ. If d is large, θ will be small. L therefore is typically 2-3 m so that the distance S10, the distance from the center of the pattern to the 1,0 reflection, is of the order of a few mm. The scattering angle, 2θ, can be calculated from tan -1 (S10/L). At small angles however, tan 2θ ≅sin2θ ≅ 2θ. Substitution into Bragg’s law and solving for d10 gives a simplified expression: d10= nλL/S
 

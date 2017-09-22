@@ -12,8 +12,8 @@ $ sudo curl -sSL https://get.docker.com/ | sh
 $ sudo groupadd docker                
 $ sudo usermod -aG docker [username] # replace [username] with your user name
 ```
-# Installing BioCAT program suite #
-Run this command to install BioCAT programs on Docker
+# Installing Muscle X program suite #
+Run this command to install Muscle X programs on Docker
 ```
 #!bash
 $ sudo docker pull biocat/musclex

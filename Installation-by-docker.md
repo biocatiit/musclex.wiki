@@ -1,4 +1,4 @@
-![](https://www.docker.com/sites/default/files/mono_horizontal_large.png)
+![docker logo](https://www.docker.com/sites/default/files/mono_horizontal_large.png)
 
 In order to install the program, you need to install Docker first 
 
@@ -16,4 +16,16 @@ Run this command to install Muscle X programs on Docker
 ```
 $ docker pull biocat/musclex
 ```
-Download musclex.sh script from [Here](https://github.com/biocatiit/musclex/blob/master/musclex.sh)
+# Running a Muscle X program #
+You need to have muscle.sh script in order to run a Muscle X program on docker. You can download muscle.sh by
+```
+$ curl https://raw.githubusercontent.com/biocatiit/musclex/master/musclex.sh -o musclex.sh
+```
+Make it executable by
+```
+$ chmod +x musclex.sh
+```
+Running the program by running musclex.sh following by a program shortcut
+```
+$ ./musclex.sh [program shortcut]
+```

@@ -8,6 +8,6 @@ The Muscle X program suite is a collection of programs intended to assist with a
 * Diffraction Centroids (dc)
 * DDF Processor (ddf)
 
-# Installing
+# Install, Update, and Usage
 * [Pip](https://github.com/biocatiit/musclex/wiki/Installation-by-pip)
 * [Docker](https://github.com/biocatiit/musclex/wiki/Installation-by-docker)

@@ -1,4 +1,3 @@
-## Overview
 When an image is selected, if there is an image in the same folder named “calibration.tif”, the calibration settings window will pop up (How to set calibration settings will be explained in the next section). If there’s no calibration image or it’s set already, the image will be processed automatically with the default parameters. However, if the image has ever been processed with the same version of the program, the cache will be downloaded, so the image won’t be processed again. Once the image is processed, the results of the analysis will be saved to a file called “summary.csv”. This summary file will be in the “bm_results” folder that is created as a sub-directory of the folder containing the selected file. Therefore, one folder will have one summary file. If you want to process multiple files in a folder, please select a file in that folder, and click “Process Current Folder”.
 
 ## Image processing and fitting model

@@ -17,3 +17,4 @@ The Muscle X Application Suite is a collection of programs intended to assist wi
 ## Others
 * [Release Notes](https://github.com/biocatiit/musclex/wiki/ReleaseNotes)
 * [Licensing](https://github.com/biocatiit/musclex/wiki/Licensing)
+* [Submit Feedback](https://github.com/biocatiit/musclex/issues)

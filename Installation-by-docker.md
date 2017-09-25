@@ -29,3 +29,7 @@ Running the program by running musclex.sh following by a program shortcut
 ```
 $ ./musclex.sh [program shortcut]
 ```
+For example, run this command to run Bio-Muscle
+```
+$ ./musclex.sh bm
+```

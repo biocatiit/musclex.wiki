@@ -1,4 +1,6 @@
-Once the program run, you will see an input file dialog, so you can select the file you want to process. When the processing window opened, there are 3 tabs on the top, 
+Once the program run, you will see an input file dialog, so you can select the file you want to process. If you want to process multiple files in a folder, please select a file in that folder, and click “Process Current Folder”.
+
+When the processing window opened, there are 3 tabs on the top, 
 * [Image](#image)
 * [Fitting](#fitting)
 * [Results](#results).

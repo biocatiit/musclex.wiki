@@ -35,7 +35,7 @@ The necessary parameters for this scheme for background subtraction are the pixe
 
 [[/images/QF/angular_img.png]]
 
-#### 5.2 Circularly symmetric Subtraction
+#### 5.2 Circularly symmetric Background Subtraction
 [[/images/QF/cir_bg.png]]
 
 The necessary parameters for this scheme for background subtraction are the pixel range in percentages, the radius bin size in pixels, smooth parameter for spline. In this method, the program will
@@ -43,7 +43,7 @@ The necessary parameters for this scheme for background subtraction are the pixe
 2. After there's a background value for each radius bin, combine all these values by fitting [Univariate Spline](https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.UnivariateSpline.html) with specified smooth parameter
 3. Generate 2D background by spread the Univariate Spline by 90 degrees. This 2D image can then be subtracted from the original image to generate a background-subtracted image
 
-#### 5.3 2D Convex hull Subtraction
+#### 5.3 2D Convex hull Background Subtraction
 [[/images/QF/2dconvex.png]]
 
 The necessary parameters for this kind of background subtraction are again R-max and R-min. Initial values for these parameters are provided by the program. Users can change these parameters if necessary.
@@ -51,7 +51,7 @@ The convex hull identifies the closest surface that contains all the points alon
 
 [[/images/QF/2dconvex_img.png]]
 
-#### 5.4 White-top-hat Subtraction
+#### 5.4 White-top-hat Background Subtraction
 [[/images/QF/tophat.png]]
 
 The white top-hat transform is an operation that extracts small elements and details from given images. The white top-hat transform of f is given by Tw(f)= f – f°b where ° denotes the morphological [opening operation](https://en.wikipedia.org/wiki/Opening_%28morphology%29) by a structural element b which we will call a kernel. This will retain features that are "smaller" than the structuring element (i.e., places where the structuring element does not fit in), and are brighter than their surroundings. So it is somewhat similar to the “rolling ball” background subtraction algorithm in ImageJ but more general. The only parameter that needs to be specified for this kind of background subtraction is the size of the applied kernel. The kernel will be created by using the [disk](http://scikit-image.org/docs/dev/api/skimage.morphology.html#skimage.morphology.disk) function from scikit-image, and applied to original image by using the [white_tophat](http://scikit-image.org/docs/dev/api/skimage.morphology.html#skimage.morphology.white_tophat) function.

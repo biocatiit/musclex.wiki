@@ -5,7 +5,7 @@ When an image is selected, if there is an image in the same folder named “cali
 The program will process an image by going through multiple processes in the order 
 ### 1. [Find Center](https://github.com/biocatiit/musclex/wiki/Image-Processing-Functions#finding-center)
 ### 2. [Calculate Rotation Angle](https://github.com/biocatiit/musclex/wiki/Image-Processing-Functions#calculate-rotation-angle)
-### 3. Calculate R-min
+### 3. [Calculate R-min](https://github.com/biocatiit/musclex/wiki/Image-Processing-Functions#calculate-r-min)
 ### 4. Calculate Box Width
 ### 5. Get Intensity Histogram
 ### 6. Apply Convex hull to intensity histogram

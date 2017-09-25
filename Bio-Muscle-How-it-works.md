@@ -7,6 +7,14 @@ The program will process an image by going through multiple processes in the ord
 ### 2. [Calculate Rotation Angle](https://github.com/biocatiit/musclex/wiki/Image-Processing-Functions#calculate-rotation-angle)
 ### 3. [Calculate R-min](https://github.com/biocatiit/musclex/wiki/Image-Processing-Functions#calculate-r-min)
 ### 4. Calculate Box Width
+The image will be rotated by the rotation angle determined above, and the area inside R-min removed as in this image. The image will be cropped by using R-min x 1.5.
+ 
+[[/images/BM/boxwidth1.png]]
+
+Then, the program will find the horizontal histogram from this image, calculate the background assuming a convex hull function to the histogram, and the integrated area will be selected as between the start and end point of the histogram. From the image above, the horizontal histogram was
+ 
+[[/images/BM/boxwidth2.png]]
+
 ### 5. Get Intensity Histogram
 ### 6. Apply Convex hull to intensity histogram
 ### 7. Find Diffraction Peaks

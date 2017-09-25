@@ -14,4 +14,4 @@ The program does this with as little user intervention as possible in order to i
 * [The Equatorial Diffraction Pattern from Striated Muscle](https://github.com/biocatiit/musclex/wiki/The-Equatorial-Diffraction-Pattern-from-Striated-Muscle)
 * [How it works](https://github.com/biocatiit/musclex/wiki/Bio-Muscle-How-it-works)
 * [How to use](https://github.com/biocatiit/musclex/wiki/Bio-Muscle-How-to-use)
-
+* [Results file](https://github.com/biocatiit/musclex/wiki/Bio-Muscle-Summary)

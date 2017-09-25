@@ -1,7 +1,7 @@
 ## Finding Center
 To find the center, the image will be converted to an 8 bit image, Gaussian filter is applied to reduce noise, apply thresholding and find the circle by fitting an ellipse to the biggest contour of the threshold image. The center is the center of ellipse. 
 
-[[/images/img_proc/center1.png]]&nbsp;&nbsp;[[/images/img_proc/center2.png]]
+[[/images/img_proc/thresh.png]]&nbsp;&nbsp;[[/images/img_proc/center2.png]]
 
 If the circle cannot be determined this way, the center will be calculated by using the “moment” method of OpenCV to find the center of the object.
 

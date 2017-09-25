@@ -9,3 +9,7 @@ If the circle cannot be determined this way, the center will be calculated by us
 The program will first calculate the initial angle by fitting an ellipse to the pattern. However, another approach will be applied to find more accurate angle by using azimuthal integration histogram. To find the angle from azimuthal integration histogram is just getting the angle with highest intensity. If the angle from this method is not too different from the initial angle, the angle from this method will be returned. Otherwise, the initial angle will be returned.
 
 [[/images/img_proc/azimuthal.png]]
+
+## Calculate R-min
+R-min is the minimum radius from the center to be analyzed in a given diffraction pattern. The program will create a radial histogram. The x-axis is radius, and the y-axis is the intensity. R-min is determined as the first valley from its maximum value. However, this radius should not be more than 170% of the maximum point location to prevent over removal. For example, if the maximum point is at 35, R-min should be between 36 - 59. If the program cannot find a valley in this range, R-min will be 59.
+[[/images/img_proc/rmin.png]]

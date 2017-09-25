@@ -21,5 +21,5 @@ $ musclex [program shortcut]
 ```
 For example, run this command to run Bio-Muscle
 ```
-$ ./musclex.sh bm
+$ musclex.sh bm
 ```

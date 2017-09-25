@@ -1,5 +1,5 @@
 Once the program run, you will see an input file dialog, so you can select the file you want to process. When the processing window opened, there are 3 tabs on the top, 
-* [Image](#image) 
+* [Image](#image)
 * [Fitting](#fitting)
 * [Results](#results).
 
@@ -37,7 +37,7 @@ After the button clicked, you will see the red circle when you move the cursor a
 [[/images/BM/rmin.png]]
 
 ### Set Box Width (Integrated Area)
-To set the integrated area, you need to click 2 positions of the image. The first one will be the start line, and the second one will be the end line as on the right. To cancel, press ESC.<br/>
+To set the integrated area, you need to click 2 positions of the image. The first one will be the start line, and the second one will be the end line. To cancel, press ESC.<br/>
 [[/images/BM/boxwidth.png]]
 
 ### Fixed Angle
@@ -47,4 +47,35 @@ This feature will allow users to fixed rotation angle for every image which has 
 This feature works in the same way as fixed angle, but the fixed value will be box width size or integrated area size. The start line will be centery - (fixed box width/2), and the end line is centery + (fixed box width/2)
 
 # Fitting
+In this tab, you will see the graph produced from the intensity histogram in the integrated area, and fitting information. 
+[[/images/BM/fitting_tab.png]]
+## General Settings
+In the section, you are able set necessary parameters for fitting process including skeletal muscle checkbox, number of peaks on each side, and fitting model. The model functions for the peaks currently supported are Voigtian and Gaussian. If the Number of Peaks selected are more  than the number of peaks, the program still tries to fit the model with the selected Number of Peaks. 
+
+[[/images/BM/general_settings.png]]
+
+In cases where the program misplaces the peak locations, you can do peak selection manually by clicking on “Start Manual Peak Selection”. After the button clicked, you can select the how many peak locations you want by clicking on the graph. However, it's sufficient to just select S<sub>10</sub> of left and right side. Click “Done” when you are done. To cancel, press ESC.
+
+[[/images/BM/peaks.png]]
+
+## Display Options
+In this section, you will be able to select what you want to see in the graph. All check boxes are all about displaying information in the graph. In the image above, 
+* Original Histogram : black line
+* After Convex hull : green line
+* Peaks : red lines
+* Fitting Graph (Best fit function graph) : blue line
+* Z line : yellow line
+* Center X : magenta line
+
+[[/images/BM/display_options2.png]]
+
+You can also zoom-in to see more detail by the same mechanism as in Image tab. All options in this section will not affect the fitting results.
+## Settings
+In this section, once a setting is changed, the fit will be recalculated. You can manually configure and lock all parameters of fitting model including Sigma C, Sigma S, Sigma D, gamma and skeletal parameters. These parameters are independent on each side, so you have to choose the side by choosing left or right tab before setting these parameters. Press "Re-fitting" when you want to re-fitting will the new settings.
+
+[[/images/BM/fitting_params.png]]
+
 # Results
+Important fitting results are shown in this tab. If the calibration parameters are set, the program will also show d<sub>10</sub>. 
+
+[[/images/BM/results.png]]

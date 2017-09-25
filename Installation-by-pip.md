@@ -9,10 +9,10 @@ $ sudo apt-get update
 $ sudo apt-get install python-pip libjpeg-dev libopencv-dev python-opencv python-qt4 cython pyfai
 ```
 
-# Installing Muscle X program suite #
+# Installing and Updating Muscle X program suite #
 Run this command to install Muscle X programs
 ```
-$ sudo pip install musclex
+$ sudo pip install -U musclex
 ```
 # Running a Muscle X program
 Simply run

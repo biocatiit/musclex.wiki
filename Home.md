@@ -4,7 +4,7 @@
 The Muscle X Application Suite is a collection of programs intended to assist with analyzing diffraction X-ray images. 
 
 ## The collection includes:
-* [Bio-muscle (bm)](https://github.com/biocatiit/musclex/wiki/Bio-Muscle-(BM))
+* [Bio-muscle (bm)](https://github.com/biocatiit/musclex/wiki/Bio-Muscle-(bm))
 * Quadrant Folding (qf)
 * Circular Projection (cp)
 * Diffraction Centroids (dc)

@@ -5,32 +5,32 @@ In order to install the program, you need to install Docker first
 # Installing Docker #
 To install Docker follow the [docker website](https://www.docker.com/community-edition) instructions and [post-install](https://docs.docker.com/engine/installation/linux/linux-postinstall/) instructions. E.g. for Ubuntu:
 ```
-$ sudo apt-get update
-$ sudo apt-get install curl
-$ sudo curl -sSL https://get.docker.com/ | sh
-$ sudo groupadd docker                
-$ sudo usermod -aG docker [username] # replace [username] with your user name
+sudo apt-get update
+sudo apt-get install curl
+sudo curl -sSL https://get.docker.com/ | sh
+sudo groupadd docker                
+sudo usermod -aG docker [username] # replace [username] with your user name
 ```
 # Installing and updating Muscle X program suite #
 You need to have muscle.sh script in order to update, and run a Muscle X program on docker. You can download muscle.sh by
 ```
-$ curl https://raw.githubusercontent.com/biocatiit/musclex/master/musclex.sh -o musclex.sh
+curl https://raw.githubusercontent.com/biocatiit/musclex/master/musclex.sh -o musclex.sh
 ```
 Make it executable by
 ```
-$ chmod +x musclex.sh
+chmod +x musclex.sh
 ```
 Run this command to install or update Muscle X programs on Docker
 ```
-$ ./musclex.sh update
+./musclex.sh update
 ```
 
 # Running a Muscle X program #
 Running the program by running musclex.sh following by a program shortcut
 ```
-$ ./musclex.sh [program shortcut]
+./musclex.sh [program shortcut]
 ```
 For example, run this command to run Bio-Muscle
 ```
-$ ./musclex.sh bm
+./musclex.sh bm
 ```

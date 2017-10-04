@@ -1,3 +1,2 @@
 # Versions
-### 1.0
-initial
+* [1.1](https://github.com/biocatiit/musclex/wiki/Version-1.1)

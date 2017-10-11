@@ -1,3 +1,3 @@
 # Versions
-* [1.1](https://github.com/biocatiit/musclex/wiki/Version-1.1)
-* [1.2](https://github.com/biocatiit/musclex/wiki/Version-1.1)
+* [1.1](https://github.com/biocatiit/musclex/wiki/Version-1.1) - _Oct 4, 2017_
+* [1.2](https://github.com/biocatiit/musclex/wiki/Version-1.2) - _Oct 10, 2017_

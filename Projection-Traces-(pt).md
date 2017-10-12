@@ -8,4 +8,4 @@ Projection Traces is a program that allows user to draw vertical or horizontal b
 
 ### More Details
 * [How it works](https://github.com/biocatiit/musclex/wiki/Projection-Traces-:-How-it-works)
-* [How to use](https://github.com/biocatiit/musclex/wiki/Projection-Traces-How-to-use)
+* [How to use](https://github.com/biocatiit/musclex/wiki/Projection-Traces-:-How-to-use)

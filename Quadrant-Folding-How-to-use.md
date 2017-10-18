@@ -37,7 +37,7 @@ In this tab, the resulting image will be displayed along with options on the rig
 
 [[/images/QF/results.png]]
 
-For the background subtraction section, by default, the program will not apply any background subtraction. To apply background subtraction, the Background Subtraction check box needs to be checked. Currently, the default method will be a Circularly Symmetric + White top hat.
+For the background subtraction section, by default, the program will not apply any background subtraction. To apply background subtraction, you can choose a method by method drop-down list. There are currently 3 options, [Circularly Symmetric](#circularly-symmetric), [2D Convex hull](#2d-convex-hull), and [White-top-hat](#white-top-hat)
 
 ### Circularly Symmetric
 

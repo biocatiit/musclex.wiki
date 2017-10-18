@@ -45,7 +45,7 @@ The necessary parameters for this scheme for background subtraction are the pixe
 2. After there's a background value for each radius bin, combine all these values by fitting spline with specified smooth and tension parameter
 3. Generate 2D background by spread the spline curve. This 2D image can then be subtracted from the original image to generate a background-subtracted image
 
-This method is the same method in [CCP13 FibreFix](http://www.diamond.ac.uk/Beamlines/Soft-Condensed-Matter/small-angle/SAXS-Software/CCP13/FibreFix/FibreFix.html) and the codes are available on [GitHub](https://github.com/scattering-central/CCP13)
+This method is from [CCP13 FibreFix](http://www.diamond.ac.uk/Beamlines/Soft-Condensed-Matter/small-angle/SAXS-Software/CCP13/FibreFix/FibreFix.html) and their fortran codes are available on [GitHub](https://github.com/scattering-central/CCP13)
 
 #### 5.2 2D Convex hull Background Subtraction
 [[/images/QF/2dconvex.png]]

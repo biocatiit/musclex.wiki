@@ -22,6 +22,7 @@ Fiber diffraction patterns from muscle have a substantial diffuse background ari
 
 In general, no one background subtraction scheme works in all parts of the image.  Generally speaking, the “White Top-Hat” algorithm works well at large radii from the center and some other algorithm will work better than others, depending on the type of muscle generating the X-ray pattern,  at low radii. There are 2 images will be produced from this process. The first image will be created using one of several  background subtraction approaches, and the second image will be created using the White-top-hat approach. These 2 images will be merged in the next process. At present, there are 4 options for background subtraction in the first (low radius) image, Angular, Circularly symmetric, 2D Convex hull, and White-top-hat.
 
+<!---
 #### 5.1 Angular Background Subtraction
 [[/images/QF/angular.png]]
 
@@ -34,16 +35,19 @@ The necessary parameters for this scheme for background subtraction are the pixe
 3. a two D background image is formed from the individual lines by assuming the same profile throughout the angular bin range that generated it. This 2D image can then be subtracted from the original image to generate a background-subtracted image
 
 [[/images/QF/angular_img.png]]
+-->
 
-#### 5.2 Circularly symmetric Background Subtraction
+#### 5.1 Circularly symmetric Background Subtraction
 [[/images/QF/cir_bg.png]]
 
 The necessary parameters for this scheme for background subtraction are the pixel range in percentages, the radius bin size in pixels, smooth parameter for spline. In this method, the program will
 1. Go to each radius bin, sort all pixel in the bin, and calculate background value by averaging intensity of pixels in specified pixel range
-2. After there's a background value for each radius bin, combine all these values by fitting [Univariate Spline](https://docs.scipy.org/doc/scipy/reference/generated/scipy.interpolate.UnivariateSpline.html) with specified smooth parameter
-3. Generate 2D background by spread the Univariate Spline by 90 degrees. This 2D image can then be subtracted from the original image to generate a background-subtracted image
+2. After there's a background value for each radius bin, combine all these values by fitting spline with specified smooth and tension parameter
+3. Generate 2D background by spread the spline curve. This 2D image can then be subtracted from the original image to generate a background-subtracted image
 
-#### 5.3 2D Convex hull Background Subtraction
+This method is the same method in [CCP13 FibreFix](http://www.diamond.ac.uk/Beamlines/Soft-Condensed-Matter/small-angle/SAXS-Software/CCP13/FibreFix/FibreFix.html) and the codes are available on [GitHub](https://github.com/scattering-central/CCP13)
+
+#### 5.2 2D Convex hull Background Subtraction
 [[/images/QF/2dconvex.png]]
 
 The necessary parameters for this kind of background subtraction are again R-max and R-min. Initial values for these parameters are provided by the program. Users can change these parameters if necessary.
@@ -51,7 +55,7 @@ The convex hull identifies the closest surface that contains all the points alon
 
 [[/images/QF/2dconvex_img.png]]
 
-#### 5.4 White-top-hat Background Subtraction
+#### 5.3 White-top-hat Background Subtraction
 [[/images/QF/tophat.png]]
 
 The white top-hat transform is an operation that extracts small elements and details from given images. The white top-hat transform of f is given by Tw(f)= f – f°b where ° denotes the morphological [opening operation](https://en.wikipedia.org/wiki/Opening_%28morphology%29) by a structural element b which we will call a kernel. This will retain features that are "smaller" than the structuring element (i.e., places where the structuring element does not fit in), and are brighter than their surroundings. So it is somewhat similar to the “rolling ball” background subtraction algorithm in ImageJ but more general. The only parameter that needs to be specified for this kind of background subtraction is the size of the applied kernel. The kernel will be created by using the [disk](http://scikit-image.org/docs/dev/api/skimage.morphology.html#skimage.morphology.disk) function from scikit-image, and applied to original image by using the [white_tophat](http://scikit-image.org/docs/dev/api/skimage.morphology.html#skimage.morphology.white_tophat) function.

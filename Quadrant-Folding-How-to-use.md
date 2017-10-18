@@ -65,7 +65,7 @@ When this method is selected, users can select R-min, R-max, the bin range in th
 
 When this method is selected, users can change the white top hat kernel size.
 
-### Merging
+## Merging
 For the merging settings, they will be under the white line in the Background Subtraction section. There is the ability to set also another top hat parameter for regions of the image outside the merge radius so the top hat parameter can be different inside and outside the merge radius if desired. To set the merge radius, “Set Manual Merge Radius” needs to be clicked and then select the radius on the image. (ESC to cancel)
 
 [[/images/QF/merge_rad.png]]

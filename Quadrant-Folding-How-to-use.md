@@ -35,36 +35,35 @@ To fix the center position to a user supplied value, you can check Fix Center ch
 # Results
 In this tab, the resulting image will be displayed along with options on the right. Display Options will provide the same options as in Original Image tab. Users can specify min and max display intensity, and zooming.  
 
-[[/images/QF/results_tab.png]]
+[[/images/QF/results.png]]
 
 For the background subtraction section, by default, the program will not apply any background subtraction. To apply background subtraction, the Background Subtraction check box needs to be checked. Currently, the default method will be a Circularly Symmetric + White top hat.
 
+### Circularly Symmetric
+
+[[/images/QF/csym_set.png]]
+
+When this method is selected, users can select R-min, R-max, radius bin size pixel ranges, and smooth parameter.
 
 ### 2D convex hull
 
-[[/images/QF/2dconvex.png]]
+[[/images/QF/2dcon_set.png]]
 
 For this method, users can select R-min and R-max manually by pressing the button and select R-min and R-max in the image as shown below
 
 [[/images/QF/rmin_rmax.png]]
-
+<!---
 ### Angular
 
 [[/images/QF/angular.png]]
 
 When this method is selected, users can select R-min, R-max, the bin range in theta (degrees) and pixel ranges.
-
+-->
 ### White top hat
 
-[[/images/QF/tophat.png]]
+[[/images/QF/tophat_set.png]]
 
 When this method is selected, users can change the white top hat kernel size.
-
-### Circularly Symmetric
-
-[[/images/QF/cir_bg.png]]
-
-When this method is selected, users can select R-min, R-max, radius bin size pixel ranges, and smooth parameter.
 
 ### Merging
 For the merging settings, they will be under the white line in the Background Subtraction section. There is the ability to set also another top hat parameter for regions of the image outside the merge radius so the top hat parameter can be different inside and outside the merge radius if desired. To set the merge radius, “Set Manual Merge Radius” needs to be clicked and then select the radius on the image. (ESC to cancel)

@@ -1,4 +1,4 @@
-*This program is available on Muscle X version 1.3a or later.*
+*This program is available on Muscle X version 1.3.0 or later.*
 
 Projection Traces is a program that allows user to draw vertical or horizontal boxes on an image in order to get its 1-D projection and fit a model to this projection by selecting approximate peak locations. 
 

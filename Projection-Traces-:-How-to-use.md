@@ -1,4 +1,4 @@
-Once the program run, you will see the steps 1 to 4 on the left that you have to do. 
+Once the program is run, you will see the steps 1 to 4 that you have to do on the left menu bar. 
 
 [[/images/PT/left_tab.png]]
 
@@ -14,13 +14,14 @@ In this page, you will know about ...
 ## Adding Boxes
 To add a box, you have to click on "Add A Box" button, and draw the box on the image. If the height of the box is smaller that its width, this box is horizontal box. Otherwise, it's a vertical box. 
 <br/>[[/images/PT/draw_box.png]]<br/>
+
 Once a box is added, there's a new tab created. You can add how many boxes you need by repeatedly adding a box. The box number will be written on the image and its information will be displayed in its tab.
 <br/>[[/images/PT/boxes.png]]<br/>
 
 ## Select Approximate peak locations
-To select approximate peak location, you can just click on the button, select them in the box and click "Done". When you select a peak, the program will automatically select its opposite side.
+To select the approximate peak locations, you can just click on the button, select them in the box and click "Done". When you select a peak, the program will automatically select the corresponding peak on the opposite site.
 <br/>[[/images/PT/image_select_peaks.png]]<br/>
-If there are multiple boxes overlapped, it's better to select the peak locations in the box tab.
+If there are multiple boxes, it's better to select the peak locations in the box tab.
 To select peaks in the box tab, you can go to that box tab and select peaks by pressing "Select Peaks" button, then select them on the 1-D projection on the left and press "Done".
 <br/>[[/images/PT/box1_select_peaks.png]]<br/>
 When peaks in a box is selected, the program will process image by these [steps](https://github.com/biocatiit/musclex/wiki/Projection-Traces-:-How-it-works) to get all results
@@ -29,10 +30,10 @@ When peaks in a box is selected, the program will process image by these [steps]
 To remove a box, you can just close its tab
 
 ## Display options
-In the image tab, there's display options on the right. These options will not affect any processing. You can check "Boxes" or "Peaks" to be displayed on the image. You can zoom-in by pressing "Zoom in" and select the zoom in area on the image by drawing a rectangle. (You can zoom-in or zoom-out by mouse wheeling too). Also, you can select min/max intensity to see the image clearly.
+In the image tab, there are display options shown on the right. These options will not affect any processing. You can check "Boxes" or "Peaks" to be displayed on the image. You can zoom-in by pressing "Zoom in" and select the zoom in area on the image by drawing a rectangle. (You can zoom-in or zoom-out by mouse wheeling too). Also, you can select min/max intensity to see the image clearly.
 <br/>[[/images/PT/image_disp_opt.png]]<br/>
 
-In each box tab, you will see multible check boxes in the section. You can check or uncheck whether you want to see it in the plot
+In each box tab, you will see multiple check boxes in the section. You can check or uncheck whether you want to see it in the plot
 <br/>[[/images/PT/box_disp_opt.png]]<br/>
 
 ## Other Options

@@ -57,7 +57,13 @@ From example above, these are 2 angular projections
 
 [[/images/CP/ang_proj.png]]
 
-While x-axis is angle in radius and y-axis is intensity. Then, 2 Gaussians will be fit to the projection to find the angle, and angle range. The distance between 2 Gaussian centers is Pi. Finally, we will get ... 
+While x-axis is angle in radius and y-axis is intensity. Then, 2 Gaussians will be fit to the projection to find the angle, and angle range. The distance between 2 Gaussian centers is Pi.
+
+[[/images/CP/fit_rings.png]]
+
+Finally, we will get ... 
 * Orientation angle of the ring
 * Standard deviation of the orientation angle
 * Area of the ring in angular direction
+
+After everything is processed, all results will be written to summary.csv and rings.csv. These files will be in folder cp_results which is created under image folder. Currently, in summary.csv contains name of the image, total intensity, and number of rings. In rings.csv, all rings in formation will be provided along with its fitting error. 

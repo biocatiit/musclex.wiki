@@ -1,4 +1,4 @@
-Once the program is run, you will see these 2 buttons for [Individual Image Mode](#individual-image-mode) and [Folder Mode/Batch Mode](folder-mode)
+Once the program is run, you will see these 2 buttons for [Individual Image Mode](#individual-image-mode) and [Folder Mode/Batch Mode](#folder-mode)
 
 [[/images/CP/start.png]]
 

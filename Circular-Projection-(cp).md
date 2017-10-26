@@ -1,4 +1,4 @@
-Circular Projection is a program to extract total integrate intensity, and every ring information. The ring information includes
+Circular Projection is a program to extract total integrate intensity, and every ring information. The ring information includes ...
 1. Distance from center to the ring
 2. Standard deviation of the ring distribution in radial direction
 3. Area of the ring in radial direction

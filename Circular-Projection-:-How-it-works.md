@@ -89,4 +89,4 @@ Angle of the best ring from rings.csv as vector direction, and total intensity f
 Angle of the best ring from rings.csv as ellipse orientation, total intensity from summary.csv as color, and angle sigma as ellipse size<br/>
 [[/images/CP/map_ellipse.png]]
 
-**The best ring is the ring which provide best fitting or lowest fitting error. Its fitting error must be less than 1. and its angle sigma must be less than 1. to prevent uniform rings to be displayed.
+_The best ring is the ring which provide best fitting or lowest fitting error. Its fitting error must be less than 1. and its angle sigma must be less than 1. to prevent uniform rings to be displayed._

@@ -1,0 +1,46 @@
+There are 2 modes for Circular Projection
+1. [Individual Image Mode](#individual-image-mode)
+2. [Folder Mode / Batch Mode](#folder-mode)
+
+# Individual Image Mode
+When an image is selected, if there is an image in the same folder named “calibration.tif”, the [calibration settings](/biocatiit/musclex/wiki/Calibration-Settings) window will pop up. If there’s no calibration image or it’s set already, the image will be processed automatically. However, if the image has ever been processed with the same version of the program, the cache will be downloaded, so the image won’t be processed again.
+
+To process an image, the program will go through multiple processes in the order
+### 1. [Find Center](https://github.com/biocatiit/musclex/wiki/Image-Processing-Functions#finding-center)
+### 2. Obtain 2D integration and 1D Radial Integration
+In this process, the program will get 2D and 1D radial integration from the image by using center from the previous process. The program will use functions from [pyFAI](http://pyfai.readthedocs.io/en/latest/) to produce the integration. 2D integration will be used in process of [Finding Rings by Log Central Differences Method](#4-find-rings-by-log-central-differences-method) and 1D integration (after Convex Hull background subtraction is applied) will be used in process of [Finding Rings by Partial Integration Method](#3-find-rings-by-partial-integration-method) and [Fitting Model](#6-fit-gaussian-models-to-1d-radial-integration)
+For example, if the image is<br/>
+[[/images/CP/image.png]]<br/>
+2D radial integration is ..<br/>
+[[/images/CP/2d_int.png]]<br/>
+and 1D radial integration is ..<br/>
+[[/images/CP/1d_int.png]]<br/>
+
+### 3. Find Rings by Partial Integration Method
+In order to find ring locations, 2 methods will be processed, Partial Integration, and [Central Difference](#3-find-rings-by-partial-integration-method). In this process, [pyFAI](http://pyfai.readthedocs.io/en/latest/) will be used to find 1D integration of each angle range. The angle size can be specified by user. Default is 90 degrees. Here are multiple 1D integrations from each range when the angle size is 90.
+
+[[/images/CP/partial.png]]
+
+For each range, the program will try to find peak locations from the integration. The program will consider a peak as a ring when a peak appears at least one fourth of number of ranges. For example, if there are 8 ranges and a peak appears in 2 ranges, this peak is a ring. However, if a peak does not appear in many ranges, but its area is big, it's also considered as a ring.
+
+### 4. Find Rings by Log Central Differences Method
+In this process, the program will try to find rings by finding runs. First, 2D integration of the image will be applied by central differences and log. After that, the program will go to each column and find runs. Runs are columns which contains pixels with high value (higher than median), and those pixels have similar value. Then, the rings will be considered from grouping runs. For example,
+
+* 2D integration<br/>
+[[/images/CP/2d_int_th.png]]
+
+* After applying log central differences<br/>
+[[/images/CP/m2_log.png]]
+
+* Finding runs (red lines)<br/>
+[[/images/CP/m2_runs.png]]
+
+* Grouping runs to rings (white lines)<br/>
+[[/images/CP/m2_rings.png]]
+
+### 5. Merge Rings
+After ring locations are calculated by 2 methods above, those rings will be merged in this process. For example, if the first method found rings at 10, 20, 30 and the second method found rings at 20, 32, 50. The final rings will be at 10, 20, 31, 50
+
+### 6. Fit Gaussian Models to 1D Radial Integration
+In this process, multiple Gaussian will be fit to 1D radial integration by using ring locations as center of Gaussian.
+### 7. Find Other Ring's Properties

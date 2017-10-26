@@ -62,8 +62,31 @@ While x-axis is angle in radius and y-axis is intensity. Then, 2 Gaussians will 
 [[/images/CP/fit_rings.png]]
 
 Finally, we will get ... 
-* Orientation angle of the ring
-* Standard deviation of the orientation angle
+* Orientation angle of the ring 
+* Standard deviation of the orientation angle (Angle sigma)
 * Area of the ring in angular direction
 
 After everything is processed, all results will be written to summary.csv and rings.csv. These files will be in folder cp_results which is created under image folder. Currently, in summary.csv contains name of the image, total intensity, and number of rings. In rings.csv, all rings in formation will be provided along with its fitting error. 
+
+# Folder Mode
+When a folder is selected, the program will get all image names in the folder, and check if all images are processed by checking summary.csv and rings.csv. If there are some images which have not been processed, the program will process all those images by [individual mode](#individual-image-mode) first, and then generate maps from summary.csv and rings.csv.
+
+In this mode, you will see 4 maps, Total Intensity Maps, Angular Range Maps, Orientation and Intensity Vector Field, and Elliptical Representation. Each pixel of the maps represents an image from the folder. **The program requires a corresponding hdf file to produce these maps**
+
+### 1. Total Intensity Maps
+Total intensity from summary.csv<br/>
+[[/images/CP/map_int.png]]
+
+### 2. Angular Range Maps
+Value of Standard deviation of the orientation angle (Angle sigma) of the best ring from rings.csv<br/>
+[[/images/CP/map_ang.png]]
+
+### 3. Orientation and Intensity Vector
+Angle of the best ring from rings.csv as vector direction, and total intensity from summary.csv as color<br/>
+[[/images/CP/map_vec.png]]
+
+### 4. Elliptical Representation
+Angle of the best ring from rings.csv as ellipse orientation, total intensity from summary.csv as color, and angle sigma as ellipse size<br/>
+[[/images/CP/map_ellipse.png]]
+
+**The best ring is the ring which provide best fitting or lowest fitting error. Its fitting error must be less than 1. and its angle sigma must be less than 1. to prevent uniform rings to be displayed.

@@ -42,5 +42,22 @@ In this process, the program will try to find rings by finding runs. First, 2D i
 After ring locations are calculated by 2 methods above, those rings will be merged in this process. For example, if the first method found rings at 10, 20, 30 and the second method found rings at 20, 32, 50. The final rings will be at 10, 20, 31, 50
 
 ### 6. Fit Gaussian Models to 1D Radial Integration
-In this process, multiple Gaussian will be fit to 1D radial integration by using ring locations as center of Gaussian.
+In this process, multiple Gaussian will be fit to 1D radial integration by using ring locations as initial centers of Gaussians. 
+
+[[/images/CP/fit_peaks.png]]
+
+After fitting, we will get ..
+* Distance from center to the ring
+* Standard deviation of the ring distribution in radial direction
+* Area of the ring in radial direction
+
 ### 7. Find Other Ring's Properties
+In this process, the program will go to each ring and obtain angular projection of the ring. 
+From example above, these are 2 angular projections 
+
+[[/images/CP/ang_proj.png]]
+
+While x-axis is angle in radius and y-axis is intensity. Then, 2 Gaussians will be fit to the projection to find the angle, and angle range. The distance between 2 Gaussian centers is Pi. Finally, we will get ... 
+* Orientation angle of the ring
+* Standard deviation of the orientation angle
+* Area of the ring in angular direction

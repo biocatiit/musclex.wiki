@@ -7,7 +7,7 @@ The Muscle X Application Suite is a collection of programs intended to assist wi
 * [Bio-muscle (bm)](https://github.com/biocatiit/musclex/wiki/Bio-Muscle-(bm))
 * [Quadrant Folding (qf)](https://github.com/biocatiit/musclex/wiki/Quadrant-Folding-(qf))
 * [Projection Traces (pt)](https://github.com/biocatiit/musclex/wiki/Projection-Traces-(pt))
-* Circular Projection (cp)
+* [Circular Projection (cp)](https://github.com/biocatiit/musclex/wiki/Circular-Projection-(cp))
 * Diffraction Centroids (dc)
 * DDF Processor (ddf)
 

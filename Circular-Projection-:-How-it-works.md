@@ -39,7 +39,7 @@ In this process, the program will try to find rings by finding runs. First, 2D i
 [[/images/CP/m2_rings.png]]
 
 ### 5. Merge Rings
-After ring locations are calculated by 2 methods above, those rings will be merged in this process. For example, if the first method found rings at 10, 20, 30 and the second method found rings at 20, 32, 50. The final rings will be at 10, 20, 31, 50
+After ring locations are calculated by 2 methods above, those rings will be merged in this process. Rings with similar distances will be averaged. For example, if the first method found rings at 50, 80, 118 and the second method found rings at 82, 120, 180. The final rings will be at 50, 81, 119, 180.
 
 ### 6. Fit Gaussian Models to 1D Radial Integration
 In this process, multiple Gaussian will be fit to 1D radial integration by using ring locations as initial centers of Gaussians. 

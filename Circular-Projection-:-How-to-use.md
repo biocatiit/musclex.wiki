@@ -45,13 +45,13 @@ You can select fitting graph that you want to see by selecting the drop down lis
 
 For fitting results, there are 2 text boxes at the bottom of this tab. 
 
-[[/images/CP/results_b1.png]]<br/>
 The box on the left will display total intensity and fitting results of peaks in 1D radial integration. For each peak, you will see ... 
 * Center of the peak : Distance from the ring to center of the diffraction. 
 * Alpha : Area underneath the peak.
 * Sigma d : Standard deviation of the ring distribution in radial direction.
 
-[[/images/CP/results_b2.png]]<br/>
+[[/images/CP/results_b1.png]]<br/>
+
 The box on the right will display fitting results of ring orientation in angular projection. For each ring, you will see ...
 * Angle : Orientation angle of the ring
 * Range : Angle +- Sigma
@@ -59,6 +59,7 @@ The box on the right will display fitting results of ring orientation in angular
 * Intensity : Area underneath the fitting gaussian
 * Fitting Error : fitting error for orientation fitting ( the acceptable error should be less than 1 )
 
+[[/images/CP/results_b2.png]]
 
 
 # Folder Mode

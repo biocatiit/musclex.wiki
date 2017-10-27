@@ -63,3 +63,28 @@ The box on the right will display fitting results of ring orientation in angular
 
 
 # Folder Mode
+After a folder is selected, and all images in the folder are processed, the program will read summary.csv and rings.csv to produce 4 maps. There are 4 tabs in this mode, so you can see any maps by choosing the tab. The maps will be displayed on the right. To see the image of a particular pixel, you can just simply click on that pixel in the maps. If the image exists, it will be shown on the left. You can change min or max intensity of the image by spin boxes under the image. To see more detail about the image, you can click "More Details" button at the bottom right corner. Then, there is a new window with individual image mode pops up, and you will see all the detail about the image.
+
+### Total Intensity Maps 
+[[/images/CP/batch_int.png]]
+
+You can change min or max intensity for the maps by spin boxes under the maps.
+
+### Angular Range Maps
+[[/images/CP/batch_ang.png]]
+
+You can change min or max intensity for the maps by spin boxes under the maps.
+
+### Orientation and Intensity Vector Field
+[[/images/CP/batch_vec.png]]
+
+You can change the length of vector by dragging the slide bar under the maps.
+
+### Elliptical Representation
+[[/images/CP/batch_ellipse.png]]
+
+If you think there might be some mistakes about fitting results at a pixel, you can fix it by ..
+1. Click on that pixel
+2. Click More Details
+3. Fix it in the individual image mode (You can close the window after fixing)
+4. Go back to Batch mode window, and click "Refresh Maps"

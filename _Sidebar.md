@@ -1,0 +1,21 @@
+[[musclex_logo.png|musclex_logo]]<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[biocat_logo.png|BioCAT]]&nbsp;&nbsp;&nbsp;&nbsp;[[IIT_Logo.png|IIT]]
+## What's Muscle X ?
+The Muscle X Application Suite is a collection of programs intended to assist with analyzing diffraction X-ray images. 
+
+## The collection includes:
+* [Bio-muscle (bm)](https://github.com/biocatiit/musclex/wiki/Bio-Muscle-(bm))
+* [Quadrant Folding (qf)](https://github.com/biocatiit/musclex/wiki/Quadrant-Folding-(qf))
+* [Projection Traces (pt)](https://github.com/biocatiit/musclex/wiki/Projection-Traces-(pt))
+* [Circular Projection (cp)](https://github.com/biocatiit/musclex/wiki/Circular-Projection-(cp))
+* Diffraction Centroids (dc)
+* DDF Processor (ddf)
+
+## Install, Update, and Usage
+* [Pip](https://github.com/biocatiit/musclex/wiki/Installation-by-pip)
+* [Docker](https://github.com/biocatiit/musclex/wiki/Installation-by-docker)
+
+## Others
+* [Release Notes](https://github.com/biocatiit/musclex/wiki/ReleaseNotes)
+* [Licensing](https://github.com/biocatiit/musclex/wiki/Licensing)
+* [Submit Feedback](https://github.com/biocatiit/musclex/issues)

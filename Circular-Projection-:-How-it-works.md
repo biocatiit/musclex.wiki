@@ -78,15 +78,19 @@ Total intensity from summary.csv<br/>
 [[/images/CP/map_int.png]]
 
 ### 2. Angular Range Maps
-Value of Standard deviation of the orientation angle (Angle sigma) of the best ring from rings.csv<br/>
+Value of Standard deviation of the orientation angle (Angle sigma) of [the best ring](#the-best-ring) from rings.csv<br/>
 [[/images/CP/map_ang.png]]
 
 ### 3. Orientation and Intensity Vector
-Angle of the best ring from rings.csv as vector direction, and total intensity from summary.csv as color<br/>
+Angle of [the best ring](#the-best-ring) from rings.csv as vector direction, and total intensity from summary.csv as color<br/>
 [[/images/CP/map_vec.png]]
 
 ### 4. Elliptical Representation
-Angle of the best ring from rings.csv as ellipse orientation, total intensity from summary.csv as color, and angle sigma as ellipse size<br/>
+Angle of [the best ring](#the-best-ring) from rings.csv as ellipse orientation, total intensity from summary.csv as color, and angle sigma as ellipse size<br/>
 [[/images/CP/map_ellipse.png]]
 
-_The best ring is the ring which provide best fitting or lowest fitting error. Its fitting error must be less than 1. and its angle sigma must be less than 1. to prevent uniform rings to be displayed._
+
+***
+
+#### The best ring 
+The ring which provides the best fitting or lowest fitting error. Its fitting error and angle sigma must be less than 1. to prevent uniform rings to be displayed.

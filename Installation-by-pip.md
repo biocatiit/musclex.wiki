@@ -9,12 +9,12 @@ sudo apt-get update
 sudo apt-get install python-pip libjpeg-dev libopencv-dev python-opencv python-qt4 cython pyfai gfortran
 ```
 
-# Installing and Updating Muscle X program suite #
+# Installing
 Run this command to install Muscle X programs
 ```
-sudo pip install -U musclex
+sudo pip install musclex
 ```
-# Running a Muscle X program
+# Running a program
 Simply run
 ```
 musclex [program shortcut]
@@ -22,4 +22,13 @@ musclex [program shortcut]
 For example, run this command to run Bio-Muscle
 ```
 musclex bm
+```
+
+# Updating
+```
+sudo pip install -U musclex
+```
+if you do not need to update other dependencies, you can run
+```
+sudo pip install -U --no-deps musclex
 ```

@@ -2,7 +2,7 @@ Release Date : Oct 24, 2017
 ### Updates
 #### 1. Diffraction Centroids
 - Convex hull range will be remember once it's set. This range will apply to the next image in the same folder
-- Minor Bug Fixes : Zoom in function didn't work properly when the image is chane
+- Minor Bug Fixes : Zoom in function didn't work properly when the image is changed
 
 #### 2. Circular Projection
 - Fixed : application was crashed in some folder 

@@ -6,3 +6,4 @@
 * [1.4.1](https://github.com/biocatiit/musclex/wiki/Version-1.4.1) - _Oct 24, 2017_
 * [1.4.2](https://github.com/biocatiit/musclex/wiki/Version-1.4.2) - _Oct 31, 2017_
 * [1.5](https://github.com/biocatiit/musclex/wiki/Version-1.5) - _Nov 8, 2017_
+* [1.5.1.0](https://github.com/biocatiit/musclex/wiki/Version-1.5.1.0) - _Nov 10, 2017_

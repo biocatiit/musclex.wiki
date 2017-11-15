@@ -8,6 +8,12 @@ To install Docker follow the [docker website](https://www.docker.com/community-e
 sudo apt-get update
 sudo apt-get install curl
 sudo curl -sSL https://get.docker.com/ | sh
+```
+For installation on Windows, you might need to do more steps [here](https://github.com/biocatiit/musclex/issues/4)
+
+# Create docker group and add a user
+You need to add a user to docker group in order to give docker run permission to the user
+```
 sudo groupadd docker                
 sudo usermod -aG docker [username] # replace [username] with your user name
 ```

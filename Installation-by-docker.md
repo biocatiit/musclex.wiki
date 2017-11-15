@@ -3,13 +3,14 @@
 In order to install the program, you need to install Docker first 
 
 # Installing Docker #
-To install Docker follow the [docker website](https://www.docker.com/community-edition) instructions and [post-install](https://docs.docker.com/engine/installation/linux/linux-postinstall/) instructions. E.g. for Ubuntu:
+To install Docker follow the [docker website](https://www.docker.com/community-edition) instructions and [post-install](https://docs.docker.com/engine/installation/linux/linux-postinstall/) instructions. 
+For Ubuntu:
 ```
 sudo apt-get update
 sudo apt-get install curl
 sudo curl -sSL https://get.docker.com/ | sh
 ```
-For installation on Windows, you might need to do more steps [here](https://github.com/biocatiit/musclex/issues/4)
+For Windows: you might need to do more steps [here](https://github.com/biocatiit/musclex/issues/4)
 
 # Create docker group and add a user
 You need to add a user to docker group in order to give docker run permission to the user

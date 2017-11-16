@@ -55,12 +55,28 @@ The convex hull identifies the closest surface that contains all the points alon
 
 [[/images/QF/2dconvex_img.png]]
 
-#### 5.3 White-top-hat Background Subtraction
+#### 5.3 Roving Window Background Subtraction
+[[/images/QF/roving.png]]
+
+The necessary parameters for this kind of background subtraction are R-max, R-max, window size, window separation, pixel range, smooth and tension factors. The roving window background subtraction method of Paul Langan estimates the background by moving a window (of size input by the user) across the collected data. The pixel values within this window are sorted and those in the user-selected range are taken as background (except pixel values lying outside the pattern extents or specified by the user as values to discard). The average pixel value within this range is then assigned to be the estimated background at the centre of the window. Fiinally, a smoothing spline under tension is fitted to fill in the gaps between window centres. (From [FibreFix Document](http://www.diamond.ac.uk/Beamlines/Soft-Condensed-Matter/small-angle/SAXS-Software/CCP13/FibreFix/FibreFix.html))
+
+#### 5.4 White-top-hat Background Subtraction
 [[/images/QF/tophat_set.png]]
 
 The white top-hat transform is an operation that extracts small elements and details from given images. The white top-hat transform of f is given by Tw(f)= f – f°b where ° denotes the morphological [opening operation](https://en.wikipedia.org/wiki/Opening_%28morphology%29) by a structural element b which we will call a kernel. This will retain features that are "smaller" than the structuring element (i.e., places where the structuring element does not fit in), and are brighter than their surroundings. So it is somewhat similar to the “rolling ball” background subtraction algorithm in ImageJ but more general. The only parameter that needs to be specified for this kind of background subtraction is the size of the applied kernel. The kernel will be created by using the [disk](http://scikit-image.org/docs/dev/api/skimage.morphology.html#skimage.morphology.disk) function from scikit-image, and applied to original image by using the [white_tophat](http://scikit-image.org/docs/dev/api/skimage.morphology.html#skimage.morphology.white_tophat) function.
 
 [[/images/QF/tophat_img.png]]
+
+#### 5.5 Smoothed Background Subtraction
+The necessary parameters are R-min, R-max, number of cycles, and filter type. This method of background subtraction is based on that of M.I. Ivanova and L. Makowski (Acta Cryst. (1998) A54, 626-631). For more information please see [CCP13 FibreFix](http://www.diamond.ac.uk/Beamlines/Soft-Condensed-Matter/small-angle/SAXS-Software/CCP13/FibreFix/FibreFix.html)
+##### 5.5.1 Gaussian
+[[/images/QF/smooth_g.png]]
+
+This filter requires FWHM parameter
+##### 5.5.1 Boxcar
+[[/images/QF/smooth_b.png]]
+
+This filter requires Box car size parameter
 
 ### 6. Merge Images
 If two background images are generated, one at high radius from the center, one at low, they are merged together by defining a “merge gradient”.  The merge radius (R-max) is the position at which the two background images are merged together while the “merge gradient” is a smoothness parameter to make the transition between the two images smooth. 

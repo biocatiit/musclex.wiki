@@ -16,6 +16,8 @@ Before drawing additional mask, you can zoom in by disable the arrow by just pre
 
 You can also change color type or intensity range by pressing the palette icon, and flip the image vertically by pressing Mona Lisa icon. To draw the mask, there're several options.
 
+[[/images/BM/drawing2.png]]
+
 1. Drawing by rectangle selection [[/images/BM/toolbar_rect.png]]
 2. Drawing by brush [[/images/BM/toolbar_brush.png]]
 3. Drawing by polygon selection [[/images/BM/toolbar_polygon.png]]
@@ -24,4 +26,5 @@ To clear the mask, press [[/images/BM/toolbar_clear.png]]
 To erase some mask, press [[/images/BM/toolbar_erase.png]] and erase them from the image
 
 # Save
+[[/images/BM/draw_done1.png]]
 After every thing is set, and OK is pressed, the blank image and mask will be saved to settings folder which is created under original selected image directory (not the blank image). When this settings is launched again, these images will be downloaded.

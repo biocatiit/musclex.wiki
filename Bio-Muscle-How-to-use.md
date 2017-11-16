@@ -22,6 +22,8 @@ In Display Options section, you are able to select what you want to see in the i
 
 You can also set min and max intensity for displayed image in this section. To zoom the image, you can click “Zoom In” button and select the zoom in area in the image, or using mouse wheeling in the image directly. This options in this section will not affect the image processing.
 ## Image Processing
+[[/images/BM/img_proc.png| display_options]] 
+
 In Image Processing section, you will see multiple buttons allow you to calibrate the image and set some properties manually.
 ### Calibration Settings
 After “Calibration Settings” is pressed, there’s a window popped up. This window will allow you to select the calibration image by clicking on Browse or setting parameters manually. See [Calibration Settings](https://github.com/biocatiit/musclex/wiki/Calibration-Settings) for more details
@@ -42,11 +44,14 @@ After the button clicked, you will see the red circle when you move the cursor a
 To set the integrated area, you need to click 2 positions of the image. The first one will be the start line, and the second one will be the end line. To cancel, press ESC.<br/>
 [[/images/BM/boxwidth.png]]
 
+### Blank image and Mask
+This option is available on version 1.6 or upper. Click [Here](https://github.com/biocatiit/musclex/wiki/Blank-Image-and-Mask) to see more details
+
 ### Fixed Angle
 This feature will allow users to fixed rotation angle for every image which has not been processed. After the checkbox is checked, the manual rotation angle which is set by buttons will be ignored.
 
 ### Fixed Box Width (Integrated Area)
-This feature works in the same way as fixed angle, but the fixed value will be box width size or integrated area size. The start line will be centery - (fixed box width/2), and the end line is centery + (fixed box width/2)
+This feature works in the same way as fixed angle, but the fixed value will be start and end position (pixel) of the box
 
 # Fitting
 In this tab, you will see the graph produced from the intensity histogram in the integrated area, and fitting information. 

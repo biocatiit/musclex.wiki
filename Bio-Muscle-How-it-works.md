@@ -15,7 +15,7 @@ Then, the program will find the horizontal histogram from this image, calculate 
 [[/images/BM/boxwidth_2.png]]
 
 ### 5. Get Intensity Histogram
-When integrated area is calculated, the program will produce a histogram from the rotated image inside the integrated area.
+When integrated area is calculated, the program will produce a histogram from the rotated image inside the integrated area. (If the blank image and mask is set, the original image will be subtracted by the blank image before rotation)
 
 [[/images/BM/hist.png]]
 ### 6. Apply Convex hull to intensity histogram

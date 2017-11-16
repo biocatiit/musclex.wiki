@@ -59,8 +59,6 @@ For each method, users can select R-min and R-max manually by pressing the butto
 You can change the parameters and click Apply to make the program re-process the background subtraction
 
 ## Merging
-For the merging settings, they will be under the white line in the Background Subtraction section. There is the ability to set also another top hat parameter for regions of the image outside the merge radius so the top hat parameter can be different inside and outside the merge radius if desired. To set the merge radius, “Set Manual Merge Radius” needs to be clicked and then select the radius on the image. (ESC to cancel)
-
-[[/images/QF/merge_rad.png]]
+For the merging settings, they will be under the white line in the Background Subtraction section. There is the ability to set also another top hat parameter for regions of the image outside the R-max so the top hat parameter can be different inside and outside the merge radius if desired. 
 
 To set the merge gradient, simply change the value in the Merge Gradient spinbox

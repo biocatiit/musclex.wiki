@@ -37,33 +37,26 @@ In this tab, the resulting image will be displayed along with options on the rig
 
 [[/images/QF/results.png]]
 
-For the background subtraction section, by default, the program will not apply any background subtraction. To apply background subtraction, you can choose a method by method drop-down list. There are currently 3 options, [Circularly Symmetric](#circularly-symmetric), [2D Convex hull](#2d-convex-hull), and [White-top-hat](#white-top-hat)
+For the background subtraction section, by default, the program will not apply any background subtraction. To apply background subtraction, you can choose a method by method drop-down list. There are currently 6 options, [Circularly Symmetric](#circularly-symmetric), [2D Convex hull](#2d-convex-hull), [Roving Window](#roving-window), [White-top-hat](#white-top-hat), [Smoothed-Gaussian](#smoothed-gaussian), and [Smoothed-Boxcar](#smoothed-boxcar)
 
-### Circularly Symmetric
-
-[[/images/QF/csym_set.png]]
-
-When this method is selected, users can select R-min, R-max, radius bin size pixel ranges, and smooth parameter.
-
-### 2D convex hull
-
-[[/images/QF/2dcon_set.png]]
-
-For this method, users can select R-min and R-max manually by pressing the button and select R-min and R-max in the image as shown below
+For each method, users can select R-min and R-max manually by pressing the button and select R-min and R-max in the image as shown below
 
 [[/images/QF/rmin_rmax.png]]
-<!---
-### Angular
 
-[[/images/QF/angular.png]]
-
-When this method is selected, users can select R-min, R-max, the bin range in theta (degrees) and pixel ranges.
--->
+### Circularly Symmetric
+[[/images/QF/csym_set.png]]
+### 2D convex hull
+[[/images/QF/2dcon_set.png]]
+### Roving Window
+[[/images/QF/roving.png]]
 ### White top hat
-
 [[/images/QF/tophat_set.png]]
+### Smoothed Gaussian
+[[/images/QF/smooth_g.png]]
+### Smoothed Boxcar
+[[/images/QF/smooth_b.png]]
 
-When this method is selected, users can change the white top hat kernel size.
+You can change the parameters and click Apply to make the program re-process the background subtraction
 
 ## Merging
 For the merging settings, they will be under the white line in the Background Subtraction section. There is the ability to set also another top hat parameter for regions of the image outside the merge radius so the top hat parameter can be different inside and outside the merge radius if desired. To set the merge radius, “Set Manual Merge Radius” needs to be clicked and then select the radius on the image. (ESC to cancel)

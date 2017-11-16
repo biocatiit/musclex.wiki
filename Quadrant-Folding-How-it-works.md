@@ -63,7 +63,7 @@ The white top-hat transform is an operation that extracts small elements and det
 [[/images/QF/tophat_img.png]]
 
 ### 6. Merge Images
-If two background  images are generated, one at high radius from the center, one at low,  they are merged together by defining a  “merge radius” and a “merge gradient”.  The merge radius is the position at which the two background images are merged together while the “merge gradient” is a smoothness parameter to make the transition between the two images smooth. 
+If two background images are generated, one at high radius from the center, one at low, they are merged together by defining a “merge gradient”.  The merge radius (R-max) is the position at which the two background images are merged together while the “merge gradient” is a smoothness parameter to make the transition between the two images smooth. 
 
 [[/images/QF/merge.png]]
 

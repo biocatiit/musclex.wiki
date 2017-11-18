@@ -4,7 +4,7 @@ Projection traces was conceived originally as a program to extract the integrate
 
 An important capability is to process whole directories of images without user intervention once the program is set up for the desired analysis. 
 
-**It is important that these images have been pre-processed using the Quadrant Folding program to ensure that the center of the diffraction pattern coincides with the center of the image (image width/2 and image height/2)**
+**It is important that these images have been pre-processed using the Quadrant Folding program to ensure that the center of the diffraction pattern coincides with the center of the image (image width/2 and image height/2) with the meridian of the pattern parallel to the long axis of the image**
 
 *This program is available on MuscleX version 1.3.0 or later.*
 

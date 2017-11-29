@@ -1,6 +1,6 @@
 ![python logo](https://www.python.org/static/community_logos/python-logo-master-v3-TM.png)
 
-In order to install the program, you need to install pip and some python modules which are not provided by PyPI or better to be installed through apt-get.
+In order to install the program, you need to install [python 2.7](https://www.python.org/) and some python modules which are not provided by PyPI or better to be installed through apt-get.
 
 # Preparing #
 There are some modules need to be installed before installing Muscle X. They are Pip, OpenCV, PyQT4 or PyQT5, gfortran, PyFAI and Cython. For Ubuntu, you can simply run these commands

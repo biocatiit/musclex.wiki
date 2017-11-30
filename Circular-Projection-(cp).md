@@ -2,12 +2,11 @@ Scanning diffraction imaging experiments attempt to determine the distribution o
 The Circular Projection program has been written in order to automatically detect individual diffraction rings and determine the structural parameters for this ring. 
 
 This information includes ...
-1. Distance from center to the ring
-2. Standard deviation of the ring distribution in radial direction
-3. Area of the ring in radial direction
-4. Orientation angle of the ring
-5. Standard deviation of the orientation angle
-6. Area of the ring in angular direction
+1.	The distance from center to the ring and the calculated d-spacing
+2.	The standard deviation of the ring intensity distribution in the radial direction
+3.	The integrated area of the ring
+4.	The orientation angle of the ring
+5.	The standard deviation of the intensity in the azimuthal direction i.e. the standard deviation of the orientation angle
 
 [[/images/CP/image_tab_s.png]]
 [[/images/CP/batch_vec_s.png]]

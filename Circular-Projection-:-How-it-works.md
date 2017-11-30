@@ -3,12 +3,12 @@ There are 2 modes for Circular Projection
 2. [Folder Mode / Batch Mode](#folder-mode)
 
 # Individual Image Mode
-When an image is selected, if there is an image in the same folder named “calibration.tif”, the [calibration settings](/biocatiit/musclex/wiki/Calibration-Settings) window will pop up. If there’s no calibration image or it’s set already, the image will be processed automatically. However, if the image has ever been processed with the same version of the program, the cache will be downloaded, so the image won’t be processed again. The calibration image or inputting the calibration information directly allows conversion of distance in pixels to d-spacings. If calibration information is not provided, distances to rings are left in number of pixels units.
+When an image is selected, if there is an image in the same folder named “calibration.tif”, the [calibration settings](/biocatiit/musclex/wiki/Calibration-Settings) the calibration settings window will pop up. If there’s no calibration image or it’s set already, the image will be processed automatically. However, if the image has ever been processed with the same version of the program, the cache will be downloaded, so the image won’t be processed again. Using a  calibration image or inputting the calibration information directly allows conversion of distance in pixels to d-spacings in nm. If calibration information is not provided, distances to diffraction rings are left in numbers of pixels.
 
 To process an image, the program will go through multiple processes in the order:
 ### 1. [Find Center](https://github.com/biocatiit/musclex/wiki/Image-Processing-Functions#finding-center)
-### 2. Obtain 2D integration and 1D Radial Integration
-In this process, the program will obtain 2D and 1D radial integrations  of the entire diffraction image  using the previously determined center. The program will use functions from the [pyFAI](http://pyfai.readthedocs.io/en/latest/) library to produce the integration using FPGA hardware acceleration if available.  The 2D integrations will be used for [Finding Rings by Log Central Differences Method](#4-find-rings-by-log-central-differences-method) and 1D integration (after Convex Hull background subtraction is applied) will be used for [Finding Rings by Partial Integration Method](#3-find-rings-by-partial-integration-method) and [Fitting Model](#6-fit-gaussian-models-to-1d-radial-integration). 
+### 2.Obtain 2D integrated intensities  and 1D Radial Integration
+In this process, the program will obtain 2D and 1D radial integrated intensities  of the entire diffraction image  using the previously determined center. The program will use functions from the [pyFAI](http://pyfai.readthedocs.io/en/latest/) library to produce the integration using FPGA hardware acceleration if available.  The 2D integrations will be used for [Finding Rings by Log Central Differences Method](#4-find-rings-by-log-central-differences-method) and 1D integration (after Convex Hull background subtraction is applied) will be used for [Finding Rings by Partial Integration Method](#3-find-rings-by-partial-integration-method) and [Fitting Model](#6-fit-gaussian-models-to-1d-radial-integration). 
 For example, if the image is<br/>
 [[/images/CP/image.png]]<br/>
 2D radial integration is ..<br/>
@@ -41,7 +41,7 @@ In this process, the program will try to find rings by finding runs. First, 2D i
 ### 5. Merge Rings
 After ring locations are calculated by 2 methods above, those rings will be merged in this process. Rings with similar distances will be averaged. For example, if the first method found rings at 50, 80, 118 and the second method found rings at 82, 120, 180. The final rings will be at 50, 81, 119, 180.
 
-### 6. Fit Gaussian Models to 1D Radial Integration
+### 6. Fit Gaussian Models to 1D Radial Integrated intensity
 In this process, multiple Gaussian will be fit to the 1D radially integrated intensity trace by using the ring locations as the initial centers for the Gaussians.
 
 [[/images/CP/fit_peaks.png]]
@@ -49,11 +49,10 @@ In this process, multiple Gaussian will be fit to the 1D radially integrated int
 After fitting, we will get ..
 * Distance from center to the ring
 * Standard deviation of the ring distribution in radial direction
-* Area of the ring in radial direction
+* Integrated area of the ring
 
-### 7. Find Other Ring's Properties
+### 7. Finding Other Properties of Each Ring
 In this process, the program will go to each ring and obtain the angular projection of the ring. In the example above, these are 2 angular projections where the x-axis is the angle in radians and the y-axis is integrated intensity. 
-
 [[/images/CP/ang_proj.png]]
 
 Then, 2 Gaussians will be fit to the projection to find the angle, and the angular range. The distance between the 2 Gaussian centers is assumed to be Pi radians.
@@ -63,15 +62,15 @@ Then, 2 Gaussians will be fit to the projection to find the angle, and the angul
 Finally, we will get ... 
 * Orientation angle of the ring 
 * Standard deviation of the orientation angle (Angle sigma)
-* Area of the ring in angular direction
+* Integrated area of the ring
 
-After everything is processed, all results will be written to summary.csv and rings.csv. These files will be in folder cp_results which is created under image folder. Currently, in summary.csv contains name of the image, total intensity, and number of rings. In rings.csv, all rings in formation will be provided along with its fitting error. 
+After everything is processed, results will be written to summary.csv and a different rings.csv  file. These files will be located in the folder cp results which is created under the folder containing the images. Currently, the file summary.csv contains the name of the image, the total diffracted intensity, and number of rings detected. In the rings.csv file, all information for all rings will be provided along with their fitting error. Note that there is no attempt made to index families of rings. Each ring is associated with its own unique d-spacing. The assumption is that the data files will be processed by user supplied code to index the patterns.
 
 # Folder Mode
 
 When a folder is selected, the program will get all image names in the folder, and check if all images have been processed by checking the summary.csv and rings.csv files. If there are some images which have not been processed, the program will process all those images using the [individual mode](#individual-image-mode) first, and then generate maps from summary.csv and rings.csv.
 
-In this mode, you will see 4 maps, Total Intensity Maps, Angular Range Maps, Orientation and Intensity Vector Field, and Elliptical Representation. Each pixel in the maps represents an individual diffraction image from the original image folder. The program requires a corresponding hdf file to produce these maps.
+In this mode, you will see 4 maps, Total Intensity Maps, Angular Range Maps, Orientation and Intensity Vector Field, and Elliptical Representation. Each pixel in the maps represents an individual diffraction image from the original image folder. To generate the maps, the program can use the  hdf data file generated by the BioCAT scanning diffraction imaging  script if it was used to  produce the image files. If there is no hdf file, one can be generated by providing start point in the X-direction and the X-pixel size and the start point in the Y direction and the Y-pixel size.
 
 ### 1. Total Intensity Maps
 Total intensity from summary.csv<br/>
@@ -93,4 +92,4 @@ Angle of [the best ring](#the-best-ring) from rings.csv as ellipse orientation, 
 ***
 
 #### The best ring 
-The ring which provides the best fitting or lowest fitting error. Its fitting error and angle sigma must be less than 1. to prevent uniform rings to be displayed.
+These are the  ring parameters which provides the lowest fitting error. The  fitting error and angle sigma must be less than 1 in order for isotropic rings to be omitted from the angular distribution maps.

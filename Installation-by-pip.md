@@ -18,8 +18,8 @@ brew install opencv
 brew install carts/qt4/pyqt
 brew install gcc
 sudo easy_install pip
-pip install pyfai
-pip install cython
+sudo pip install pyfai
+sudo pip install cython
 ```
 
 # Installing

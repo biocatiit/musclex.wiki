@@ -11,7 +11,7 @@ sudo apt-get update
 sudo apt-get install curl
 sudo curl -sSL https://get.docker.com/ | sh
 ```
-For Windows: you might need to do more steps [here](https://github.com/biocatiit/musclex/issues/4)
+For Windows: you might need to do more steps as described [here](https://github.com/biocatiit/musclex/issues/4)
 
 # Create docker group and add a user
 You need to add a user to docker group in order to give docker run permission to the user
@@ -20,7 +20,7 @@ sudo groupadd docker
 sudo usermod -aG docker [username] # replace [username] with your user name
 ```
 # Installing and updating Muscle X program suite #
-You need to have muscle.sh script in order to update, and run a Muscle X program on docker. You can download muscle.sh by
+You need to have the muscle.sh script available in order to update, and run a Muscle X program on docker. You can download muscle.sh by
 ```
 curl https://raw.githubusercontent.com/biocatiit/musclex/master/musclex.sh -o musclex.sh
 ```

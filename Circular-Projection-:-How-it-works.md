@@ -8,12 +8,12 @@ When an image is selected, if there is an image in the same folder named “cali
 To process an image, the program will go through multiple processes in the order:
 ### 1. [Find Center](https://github.com/biocatiit/musclex/wiki/Image-Processing-Functions#finding-center)
 ### 2.Obtain 2D integrated intensities  and 1D Radial Integration
-In this process, the program will obtain 2D and 1D radial integrated intensities  of the entire diffraction image  using the previously determined center. The program will use functions from the [pyFAI](http://pyfai.readthedocs.io/en/latest/) library to produce the integration using FPGA hardware acceleration if available.  The 2D integrations will be used for [Finding Rings by Log Central Differences Method](#4-find-rings-by-log-central-differences-method) and 1D integration (after Convex Hull background subtraction is applied) will be used for [Finding Rings by Partial Integration Method](#3-find-rings-by-partial-integration-method) and [Fitting Model](#6-fit-gaussian-models-to-1d-radial-integration). 
+In this process, the program will obtain 2D and 1D radial integrated intensities  of the entire diffraction image  using the previously determined center. The program will use functions from the [pyFAI](http://pyfai.readthedocs.io/en/latest/) library to produce the integrated intensity using FPGA hardware acceleration if available.  The 2D integrated intensity will be used for [Finding Rings by Log Central Differences Method](#4-find-rings-by-log-central-differences-method) and 1D integrated intensity (after Convex Hull background subtraction is applied) will be used for [Finding Rings by Partial Integration Method](#3-find-rings-by-partial-integration-method) and [Fitting Model](#6-fit-gaussian-models-to-1d-radial-integration). 
 For example, if the image is<br/>
 [[/images/CP/image.png]]<br/>
-2D radial integration is ..<br/>
+The 2D radial integrated intensity map is ..<br/>
 [[/images/CP/2d_int.png]]<br/>
-and 1D radial integration is ..<br/>
+and the 1D radial integrated map is ..<br/>
 [[/images/CP/1d_int.png]]<br/>
 
 ### 3. Find Rings by Partial Integration Method
@@ -41,7 +41,7 @@ This can be useful at locating weak peaks in the presence of strong ones in a pa
 ### 5. Merge Rings
 After the ring locations are calculated by 2 methods above, those rings will be merged in this process. Rings with similar distances will be averaged. For example, if the first method found rings at 50, 80, 118 pixels and the second method found rings at 82, 120, 180 pixels. The final rings will be at 50, 81, 119, 180 pixels.
 
-### 6. Fit Gaussian Models to 1D Radial Integrated intensity
+### 6. Fit Gaussian Models to the 1D Radial Integrated intensity
 In this process, multiple Gaussians will be fit to the 1D radially integrated intensity trace by using the ring locations as the initial centers for the Gaussians.
 
 [[/images/CP/fit_peaks.png]]
@@ -64,7 +64,7 @@ Finally, we will get ...
 * Standard deviation of the orientation angle (Angle sigma)
 * Integrated area of the ring
 
-After everything is processed, results will be written to summary.csv and a different rings.csv  file. These files will be located in the folder cp results which is created under the folder containing the images. Currently, the file summary.csv contains the name of the image, the total diffracted intensity, and number of rings detected. In the rings.csv file, all information for all rings will be provided along with their fitting error. Note that there is no attempt made to index families of rings. Each ring is associated with its own unique d-spacing. The assumption is that the data files will be processed by user supplied code to index the patterns.
+After everything is processed, results will be written to summary.csv and a different rings.csv  file. These files will be located in the folder cp results which is created under the folder containing the images. Currently, the file summary.csv contains the name of the image, the total diffracted intensity, and number of rings detected. In the rings.csv file, all information for all rings will be provided along with their fitting error. Note that there is no attempt made to index families of rings. Each ring is associated with its own unique d-spacing. The assumption is that the results data files will be processed by user supplied code to index the patterns.
 
 # Folder Mode
 

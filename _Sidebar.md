@@ -9,8 +9,8 @@ The Muscle X Application Suite is a collection of programs intended to assist wi
 * [Projection Traces (pt)](https://github.com/biocatiit/musclex/wiki/Projection-Traces-(pt))
 * [Circular Projection (cp)](https://github.com/biocatiit/musclex/wiki/Circular-Projection-(cp))
 * [Image Merger (im)](https://github.com/biocatiit/musclex/wiki/Image-Merger-(im))
-* Diffraction Centroids (dc)
-* DDF Processor (ddf)
+* [Diffraction Centroids (dc)](https://github.com/biocatiit/musclex/wiki/Diffraction-Centroids-(dc))
+* [DDF Processor (ddf)](https://github.com/biocatiit/musclex/wiki/DDF-Processor-(ddf))
 
 ## Install, Update, and Usage
 * [Pip](https://github.com/biocatiit/musclex/wiki/Installation-by-pip)

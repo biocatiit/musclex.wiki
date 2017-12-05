@@ -12,6 +12,6 @@ The program does this with as little user intervention as possible in order to i
 
 ### More Details
 * [The Equatorial Diffraction Pattern from Striated Muscle](https://github.com/biocatiit/musclex/wiki/The-Equatorial-Diffraction-Pattern-from-Striated-Muscle)
-* [How it works](https://github.com/biocatiit/musclex/wiki/Equator-How-it-works)
-* [How to use](https://github.com/biocatiit/musclex/wiki/Equator-How-to-use)
-* [Results file](https://github.com/biocatiit/musclex/wiki/Equator-Summary)
+* [How it works](https://github.com/biocatiit/musclex/wiki/Equator-:-How-it-works)
+* [How to use](https://github.com/biocatiit/musclex/wiki/Equator-:-How-to-use)
+* [Results file](https://github.com/biocatiit/musclex/wiki/Equator-:-Summary)

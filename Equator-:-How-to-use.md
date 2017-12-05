@@ -3,7 +3,7 @@ Once the program run, you will see an input file dialog, so you can select the f
 When the processing window opened, there are 3 tabs on the top, 
 * [Image](#image)
 * [Fitting](#fitting)
-* [Results](#results).
+* [Results](#results)
 
 # Image
 In this tab, you will see the selected image, Display Options section, and Image Processing section, Reject check box, next button previous button, and Process This Folder button.

@@ -4,7 +4,7 @@
 The Muscle X Application Suite is a collection of programs intended to assist with analyzing small-angle X-ray diffraction of muscle patterns. 
 
 ## The collection includes:
-* [Bio-Muscle (bm)](https://github.com/biocatiit/musclex/wiki/Bio-Muscle-(bm))
+* [Equator (eq)](https://github.com/biocatiit/musclex/wiki/Equator-(eq))
 * [Quadrant Folding (qf)](https://github.com/biocatiit/musclex/wiki/Quadrant-Folding-(qf))
 * [Projection Traces (pt)](https://github.com/biocatiit/musclex/wiki/Projection-Traces-(pt))
 * [Circular Projection (cp)](https://github.com/biocatiit/musclex/wiki/Circular-Projection-(cp))

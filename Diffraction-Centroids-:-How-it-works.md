@@ -1,7 +1,7 @@
 This program requires you to specify peak ranges, and approximate locations of off-meridian peaks if you want to get information from them. If number of frames to average is more than 1, all selected images will be averaged. The program will process the average image by going through multiple processes in the order. 
 
 ## Meridian
-Required parameters : all peak ranges
+Required parameters : all peak ranges and names
 ### 1. [Find Center](https://github.com/biocatiit/musclex/wiki/Image-Processing-Functions#finding-center)
 ### 2. [Calculate Rotation Angle](https://github.com/biocatiit/musclex/wiki/Image-Processing-Functions#calculate-rotation-angle)
 ### 3. [Calculate R-min](https://github.com/biocatiit/musclex/wiki/Image-Processing-Functions#calculate-r-min)

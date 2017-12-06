@@ -37,4 +37,11 @@ Required parameters : x1,x2,x3,x4,peak 59 range, and peak 51 range.
 ### 11 Get Off-Meridian Intensity Histograms
 There are 4 histograms will be produced from this process, Top-left, Top-right, Bottom-left, and Bottom-right. Left histograms are the vertical integrated intensity between x1 and x2 while the right histograms are vertical integrated intensity between x3 and x4. They are all split to top and bottom by using center y
 
-### 12 
+### 12 Get 59 and 51 peak locations
+Same process meridian's [Get Peaks](#7-get-peaks)
+
+### 13 Calculate Baselines for peak 59 and 51
+Same process meridian's [Calculate Baselines](#8-calculate-baselines)
+
+### 14 Calculate other informations for peak 59 and 51
+Same process meridian's [Calculate other information](#9-calculate-other-information)

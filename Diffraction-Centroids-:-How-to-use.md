@@ -22,16 +22,50 @@ In this tab, you will see the input image, 2 graphs and many options on the righ
 In this section, you will see the name of images. In the example above, there is only 1 image selected, so it displayed only 1 file.
 
 ## Display Options
-In this section, you can set min and max intensities, zoom in and full zoom out. To zoom in the image, you have to click Zoom in Image button and draw a zoom rectangle in the image. You can also see mouse wheeling to zoom in and zoom out.
+In this section, you can set what you want to see in the image, set min or max intensities, zoom in and full zoom out. To zoom in the image, you have to click Zoom in Image button and draw a zoom rectangle in the image. You can also see mouse wheeling to zoom in and zoom out.
 
 ## Calculation Settings
 In this section, you can do 
 ### 1. Set Center and Rotation Angle
-In order to set center and rotation angle, you have to draw a line from a meridian reflection to its corresponding reflection as below 
+Before setting manual rotation and center, it’s better to zoom the image to the area of the diffraction because it will be easier to set these parameters correctly. To set the rotation and center, you need to click 2 positions of the image. The first one will be a reflection peak on one side of the meridian, and the second one will be the corresponding (opposite) reflection peak on the other side of the meridian. To cancel, press ESC.
 
 [[/images/DC/center.png]]
 
+### 2. Set Rotation Angle
+This assumes that the center of diffraction is correct. After the button is clicked, the program will allow users to select an angle by moving a line. Clicking on image when the line is on the meridian of the diffraction pattern will set manual rotation angle. To cancel, press ESC.
+
+[[/images/DC/rotate.png]]
+
+### 3. Set Meridian Area
+Meridian Area is the integrated area along the meridian. To set it, you need to click 2 positions of the image which are left and right side of the box. To cancel, press ESC.
+
+[[/images/DC/int_area.png]]
+
+### 4. Set Left/Right Off-Meridian Area
+Left Off-Meridian area is x1, and x2 while Right Off-Meridian is x3, and x4. These options will be available only when you check Off-Meridian. To set the area, you can do the same thing as Set Meridian Area. To cancel, press ESC.
+
 # Top & Bottom Diffractions
+[[/images/DC/top.png]]
+
+For both Top and Bottom Diffraction tabs, you will see the same GUI providing different information. The graph will be integrated intensity histogram along the meridian. Also, there are 2 sections at the bottom and result table on the right.
+
+## Display Options
+In this section, you can set what you want to see in the graph by checking boxes, and zoom in or full zoom out.
+
+## Settings
+In this section, you can set start and end of convex hull by pressing the button and click start and end location in the graph. After these points are set, the program will apply them to other images in the same folder.
+
+[[/images/DC/top_conv.png]]
+
+## Result table
+This table will display all information of each peaks : name, centroid, baseline, intensity(area). 
+[[/images/DC/table.png]]
+
+You can reject a peak by checking Reject check box. Also, you can change baseline by just typing the new baseline in the table
+
+[[/images/DC/table2.png]]
+
+By default, baseline will be 50% of peak height. However, you can change it here by typing a new baseline value or percentage by putting '%' at the end.
 
 # Off-Meridian
-
+This tab will be displayed only when Off-Meridian option is checked.

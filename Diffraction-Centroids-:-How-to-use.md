@@ -68,4 +68,22 @@ You can reject a peak by checking Reject check box. Also, you can change baselin
 By default, baseline will be 50% of peak height. However, you can change it here by typing a new baseline value or percentage by putting '%' at the end.
 
 # Off-Meridian
-This tab will be displayed only when Off-Meridian option is checked.
+This tab will be displayed only when Off-Meridian option is checked. In this tab, you will see result table, settings section and 4 graphs which are Top-left, Top-right, Bottom-left, and Bottom right integrated intensity inside off-meridian box. 
+
+[[/images/DC/off_mer2.png]]
+
+The table on the right contains all information of peak 59 and 51 on each quadrant. 
+
+[[/images/DC/offmer_res.png]]
+
+You can also change the baseline by typing the new value or percentage (default is 50%)
+
+[[/images/DC/offmer_baseline.png]]
+
+For example, if you set baseline to 80%, the result will be as below
+
+[[/images/DC/offmer_baseline2.png]]
+
+Moreover, you can set start and end points for Convex hull background subtraction by pressing Set Convex hull range and click on a graph. This range will apply to all quadrants.
+
+[[/images/DC/off_mer_conv.png]]

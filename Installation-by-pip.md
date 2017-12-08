@@ -5,7 +5,7 @@ In order to install the program, you need to install [python 2.7 or 3.6](https:/
 # Preparing #
 There are some modules need to be installed before installing Muscle X. They are Pip, OpenCV, PyQT4 or PyQT5, gfortran, PyFAI and Cython. 
 
-For Ubuntu:
+For Linux:
 ```
 sudo apt-get update
 sudo apt-get install python-pip libjpeg-dev libopencv-dev python-opencv python-qt4 cython pyfai gfortran

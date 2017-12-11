@@ -36,7 +36,7 @@ For example, run this command to run Bio-Muscle
 ```
 musclex bm
 ```
-_If you get ImportError: C extension: iNaT not built. If you want to import pandas from the source directory, you may need to run 'python setup.py build_ext --inplace --force' to build the C extensions first while you're running the program, please re-install pandas by_
+If you get _ImportError: C extension: iNaT not built. If you want to import pandas from the source directory, you may need to run 'python setup.py build_ext --inplace --force' to build the C extensions first while you're running the program_, please re-install pandas by
 ```
 pip install -U pandas
 ```

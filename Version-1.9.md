@@ -1,4 +1,4 @@
-Release Date : Dec 8, 2017
+Release Date : Dec 14, 2017
 
 ### Updates
 #### 1. Circular Projection

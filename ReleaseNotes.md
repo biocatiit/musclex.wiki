@@ -13,3 +13,4 @@
 * [1.8](https://github.com/biocatiit/musclex/wiki/Version-1.8) - _Dec 5, 2017_
 * [1.8.1-1.8.2](https://github.com/biocatiit/musclex/wiki/Version-1.8.2) - _Dec 8, 2017_
 * [1.9](https://github.com/biocatiit/musclex/wiki/Version-1.9) - _Dec 14, 2017_
+* [1.9.1](https://github.com/biocatiit/musclex/wiki/Version-1.9.1) - _Dec 19, 2017_

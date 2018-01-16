@@ -82,6 +82,7 @@ In this section, once a setting is changed, the fit will be recalculated. You ca
 
 [[/images/BM/fitting_params.png]]
 
+Diffraction data taken on integrating detectors such as CCD detectors will have read noise. This can result in a constant offset to the background subtracted diffraction peaks from zero. This can lead to systematic error("BAckgeos in your peak measurement. In this case it is possible to add a user selected constant offset ("Background K") that is added to the fitting function prior to fitting the data. In practice this number is selected as the number that provides the best "eyeball" fit to the residual background. Since this residual background often has some residual structure that is hard to model, the constant is not adjusted by the fitting proces.s
 # Results
 Important fitting results are shown in this tab. If the calibration parameters are set, the program will also show d<sub>10</sub>. 
 

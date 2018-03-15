@@ -1,4 +1,4 @@
-There are 2 modes for Circular Projection
+There are 2 modes for Scanning Diffraction
 1. [Individual Image Mode](#individual-image-mode)
 2. [Folder Mode / Batch Mode](#folder-mode)
 

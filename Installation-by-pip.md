@@ -22,6 +22,15 @@ sudo pip install pyfai
 sudo pip install cython
 ```
 
+For Windows:
+```
+pip install cython numpy pyqt5 opencv-python pyfai
+```
+Besides, [Microsoft Build Tools 2015 Update 3](https://www.visualstudio.com/vs/older-downloads/) is the minimal requirement
+for building and running C extensions. (Basic functions from **Microsoft Build Tools 2015 Update 3** is enough for our
+purpose. We do not need to install the whole Visual Studio.)  
+Omit keyword *sudo* in the command of following parts when working on Windows.
+
 # Installing
 Run this command to install Muscle X programs
 ```

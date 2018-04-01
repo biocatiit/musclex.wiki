@@ -5,13 +5,13 @@ In order to install the program, you need to install [python 2.7 or 3.6](https:/
 # Preparing #
 There are some modules need to be installed before installing Muscle X. They are Pip, OpenCV, PyQT4 or PyQT5, gfortran, PyFAI and Cython. 
 
-For Linux:
+## Linux
 ```
 sudo apt-get update
 sudo apt-get install python-pip libjpeg-dev libopencv-dev python-opencv python-qt4 cython pyfai gfortran
 ```
 
-For Mac OS:
+## Mac OS
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 brew install opencv
@@ -22,14 +22,32 @@ sudo pip install pyfai
 sudo pip install cython
 ```
 
-For Windows:
+## Windows
+For windows, we have built the Fortran source for you, so Fortran compiler is not required. But C compiler is still required to build C extensions during the installation process, and **Microsoft Visual C++** (MSVC) is recommended.
+
+### Python 2.7 on Windows
+The default MSVC chosen by Python 2.7 is MSVC 9.0. We recommend forcing the use of MSVC 14.0 instead. Follow the steps below.
+
+1. Uninstall **Microsoft Visual C++ Compiler for Python 2.7** (MSVC 9.0)  
+  If [Microsoft Visual C++ Compiler for Python 2.7][1] is installed, uninstall it (See [Repair or remove programs in Windows 10][3]).
+2. Install **Microsoft Build Tools 2015 Update 3** (MSVC 14.0)  
+  The minimal customized installation of [Microsoft Build Tools 2015 Update 3][2] is not enough. Make sure Windows SDK (8.1 or 10) is included.
+3. Temporarily set environment variable `VS90COMNTOOLS`  
+  Type the following command in your current cmd prompt:  
+  `set VS90COMNTOOLS=%VS140COMNTOOLS%`
+
+Then install dependencies:
+```
+pip install numpy cython python-qt5 opencv-python pyfai
+```
+
+### Python 3.6 on Windows
+The default MSVC chosen by Python 3.6 is MSVC 14.0. The minimal customized installation of [Microsoft Build Tools 2015 Update 3][2] is enough. Then install dependencies: 
 ```
 pip install cython numpy pyqt5 opencv-python pyfai
 ```
-Besides, [Microsoft Build Tools 2015 Update 3](https://www.visualstudio.com/vs/older-downloads/) is the minimal requirement
-for building and running C extensions. (Basic functions from **Microsoft Build Tools 2015 Update 3** is enough for our
-purpose. We do not need to install the whole Visual Studio.)  
-Omit keyword *sudo* in the command of following parts when working on Windows.
+
+> Omit keyword *sudo* in the commands in following parts when working on Windows.
 
 # Installing
 Run this command to install Muscle X programs
@@ -58,3 +76,7 @@ if you do not need to update other dependencies, you can run
 ```
 sudo pip install -U --no-deps musclex
 ```
+
+[1]: http://aka.ms/vcpython27
+[2]: https://www.visualstudio.com/vs/older-downloads/
+[3]: https://support.microsoft.com/en-us/help/4028054/windows-repair-or-remove-programs-in-windows-10

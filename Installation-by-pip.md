@@ -15,7 +15,7 @@ sudo apt-get install python-pip libjpeg-dev libopencv-dev python-opencv python-q
 ```
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 brew install opencv
-brew install carts/qt4/pyqt
+brew install cartr/qt4/pyqt
 brew install gcc
 sudo easy_install pip
 sudo pip install pyfai

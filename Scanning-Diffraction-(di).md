@@ -13,4 +13,4 @@ This information includes ...
 
 ### More Details
 * [How it works](https://github.com/biocatiit/musclex/wiki/Scanning-Diffraction-:-How-it-works)
-* [How to use](https://github.com/biocatiit/musclex/wiki/Circular-Projection-:-How-to-use)
+* [How to use](https://github.com/biocatiit/musclex/wiki/Scanning-Diffraction-:-How-to-use)

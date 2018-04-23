@@ -15,6 +15,7 @@ The Muscle X Application Suite is a collection of programs intended to assist wi
 ## Install, Update, and Usage
 * [Pip](https://github.com/biocatiit/musclex/wiki/Installation-by-pip)
 * [Docker](https://github.com/biocatiit/musclex/wiki/Installation-using-Docker)
+* [Installer](https://github.com/biocatiit/musclex/wiki/Installation-by-installer)
 
 ## Others
 * [Release Notes](https://github.com/biocatiit/musclex/wiki/ReleaseNotes)

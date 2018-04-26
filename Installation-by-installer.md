@@ -6,10 +6,9 @@ Install through [Windows Installer](https://sourceforge.net/projects/musclex/) o
 ### Run
 Find the shortcut of MuscleX on the Desktop or in the Start Menu, click it to run.
 
-Change directory to your installation directory and run musclex or musclex-launcher.
+Or if you want to start up it in cmd prompt, change directory to your installation directory and run musclex or musclex-launcher.
 ```
 cd %ProgramFiles%\BioCAT\MuscleX
 .\musclex-launcher
 ```
-Some sample image data are installed to your "Documents" directory under folder `MuscleX`.
-Feel free to use them.
+Some sample image data are installed to your "Documents" directory under folder `MuscleX`. Feel free to use them.

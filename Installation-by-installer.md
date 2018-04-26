@@ -1,11 +1,15 @@
 For users who do not want to play with Python or Docker environment, we provide the installer for stand-alone MuscleX program.
 
 ## Windows
-Install through [Windows Installer](http://www.cs.iit.edu/~agam/public/biocat/musclex.msi) on Windows (64-bit).
+Install through [Windows Installer](https://sourceforge.net/projects/musclex/) on Windows (64-bit).
 
 ### Run
-Change directory to your installation directory and run musclex.
+Find the shortcut of MuscleX on the Desktop or in the Start Menu, click it to run.
+
+Change directory to your installation directory and run musclex or musclex-launcher.
 ```
 cd %ProgramFiles%\BioCAT\MuscleX
-.\musclex
+.\musclex-launcher
 ```
+Some sample image data are installed to your "Documents" directory under folder `MuscleX`.
+Feel free to use them.

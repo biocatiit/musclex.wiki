@@ -1,4 +1,4 @@
-For users who do not want to play with Python or Docker environment, we provide the installer for stand-alone MuscleX program.
+For users who do not want to play with Python or Docker environment, we provide  installers for a stand-alone MuscleX program.
 
 ## Windows
 Install through [Windows Installer](https://sourceforge.net/projects/musclex/) on Windows (64-bit).

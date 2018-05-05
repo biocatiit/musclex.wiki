@@ -1,5 +1,8 @@
 [[musclex_logo.png|musclex_logo]]<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[[biocat_logo.png|BioCAT]]&nbsp;&nbsp;&nbsp;&nbsp;[[IIT_Logo.png|IIT]]
+
+> This wiki page is a legacy version. See our latest documentation [here](https://musclex.readthedocs.io).
+
 ## What's Muscle X ?
 The Muscle X Application Suite is a collection of programs intended to assist with analyzing small-angle X-ray diffraction patterns from muscle . 
 
